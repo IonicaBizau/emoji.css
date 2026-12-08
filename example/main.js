@@ -3,7 +3,7 @@ window.addEventListener("load", function () {
     var $$ = document.querySelectorAll.bind(document)
       , $ = document.querySelector.bind(document)
       , singleItem = $(".single-item")
-      , emojiChars = $(".emoji-chars").innerHTML.split(",")
+      , emojiChars = $(".emoji-chars").innerHTML.split(",").map(function (c) { return c.trim(); })
       ;
 
     var featured = $$(".wrapper .featured-icon")
@@ -23,17 +23,33 @@ window.addEventListener("load", function () {
     function checkHash() {
         if (location.hash) {
             var iconName = location.hash.substring(6)
-              , elms = $$(".icon-list .ec.ec-" + iconName)
-              , iconElm = elms[0]
+              , baseName = iconName.replace(/-tone-\d$/, "")
+              , cIcon = iconsCache[baseName]
+              , tonesElm = singleItem.querySelector(".tones")
+              , tonesCount = cIcon && +cIcon.$.dataset.tones || 0
               ;
 
-            if (!iconElm) {
+            if (emojiChars.indexOf("ec-" + iconName) === -1) {
                 return;
             }
 
             singleItem.querySelector(".title").innerHTML = ".ec-" + iconName;
             singleItem.querySelector(".icon").setAttribute("class", "icon ec ec-" + iconName);
             singleItem.querySelector("pre").innerHTML = "&lt;span class=\"ec ec-" + iconName + "\"&gt;&lt;/span&gt;";
+
+            // Show the skin tone variants, if any
+            tonesElm.innerHTML = "";
+            for (var t = 0; t <= tonesCount; ++t) {
+                var toneName = baseName + (t ? "-tone-" + t : "")
+                  , toneElm = document.createElement("a")
+                  ;
+                toneElm.setAttribute("class", "ec ec-" + toneName);
+                toneElm.setAttribute("href", "#icon-" + toneName);
+                toneElm.setAttribute("title", ".ec-" + toneName);
+                tonesElm.appendChild(toneElm);
+            }
+            tonesElm.style.display = tonesCount ? "" : "none";
+
             document.body.setAttribute("class", "single-view");
             return;
         }
@@ -47,7 +63,7 @@ window.addEventListener("load", function () {
     for (var i = 0; i < itemElms.length; ++i) {
         var c = itemElms[i]
           , iconName = c.dataset.iconName.trim()
-          , iconKeywords = c.dataset.keywords.split(",")
+          , iconKeywords = c.dataset.keywords.split(",").map(function (k) { return k.trim(); })
           ;
 
         iconKeywords.push(iconName);
@@ -60,9 +76,15 @@ window.addEventListener("load", function () {
     var $titleWrapper = $("section.title");
     $(".search-input").addEventListener("input", function () {
 
-        var search = this.value.trim()
+        var search = this.value.trim().toLowerCase()
           , names = Object.keys(iconsCache)
           ;
+
+        // Go back to the icon list when searching from a single icon page
+        if (location.hash) {
+            history.pushState(null, "", location.pathname + location.search);
+            checkHash();
+        }
 
         if (search) {
             $featuredWrapper.classList.add("closed");
@@ -73,9 +95,8 @@ window.addEventListener("load", function () {
         }
 
         function check(cIcon, s) {
-            var re = new RegExp(s);
             for (var i = 0; i < cIcon.k.length; ++i) {
-                if (re.test(cIcon.k[i])) {
+                if (cIcon.k[i].indexOf(s) !== -1) {
                     return true;
                 }
             }

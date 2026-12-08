@@ -1,5 +1,5 @@
 .ec {
-  font-family: monospace;
+  font-family: "Apple Color Emoji", "Segoe UI Emoji", "Noto Color Emoji", "Twemoji Mozilla", "Segoe UI Symbol", "Android Emoji", "EmojiSymbols", "EmojiOne Color", monospace;
   color: #000;
 }
 .ec-100:before {
@@ -22,6 +22,9 @@
 }
 .ec-rofl:before {
   content: "🤣";
+}
+.ec-partying:before {
+  content: "🥳";
 }
 .ec-smiley:before {
   content: "😃";
@@ -50,6 +53,9 @@
 .ec-upside-down-face:before {
   content: "🙃";
 }
+.ec-relaxed:before {
+  content: "☺️";
+}
 .ec-yum:before {
   content: "😋";
 }
@@ -58,6 +64,9 @@
 }
 .ec-heart-eyes:before {
   content: "😍";
+}
+.ec-smiling-face-with-three-hearts:before {
+  content: "🥰";
 }
 .ec-kissing-heart:before {
   content: "😘";
@@ -74,6 +83,15 @@
 .ec-stuck-out-tongue-winking-eye:before {
   content: "😜";
 }
+.ec-zany:before {
+  content: "🤪";
+}
+.ec-raised-eyebrow:before {
+  content: "🤨";
+}
+.ec-monocle:before {
+  content: "🧐";
+}
 .ec-stuck-out-tongue-closed-eyes:before {
   content: "😝";
 }
@@ -88,6 +106,9 @@
 }
 .ec-sunglasses:before {
   content: "😎";
+}
+.ec-star-struck:before {
+  content: "🤩";
 }
 .ec-clown-face:before {
   content: "🤡";
@@ -122,6 +143,18 @@
 .ec-lying-face:before {
   content: "🤥";
 }
+.ec-hand-over-mouth:before {
+  content: "🤭";
+}
+.ec-shushing:before {
+  content: "🤫";
+}
+.ec-symbols-over-mouth:before {
+  content: "🤬";
+}
+.ec-exploding-head:before {
+  content: "🤯";
+}
 .ec-flushed:before {
   content: "😳";
 }
@@ -147,7 +180,7 @@
   content: "🙁";
 }
 .ec-frowning-face:before {
-  content: "☹";
+  content: "☹️";
 }
 .ec-persevere:before {
   content: "😣";
@@ -160,6 +193,9 @@
 }
 .ec-weary:before {
   content: "😩";
+}
+.ec-pleading:before {
+  content: "🥺";
 }
 .ec-triumph:before {
   content: "😤";
@@ -200,6 +236,12 @@
 .ec-sweat:before {
   content: "😓";
 }
+.ec-hot:before {
+  content: "🥵";
+}
+.ec-cold:before {
+  content: "🥶";
+}
 .ec-sob:before {
   content: "😭";
 }
@@ -218,6 +260,9 @@
 .ec-sneezing-face:before {
   content: "🤧";
 }
+.ec-vomiting:before {
+  content: "🤮";
+}
 .ec-mask:before {
   content: "😷";
 }
@@ -226,6 +271,9 @@
 }
 .ec-face-with-head-bandage:before {
   content: "🤕";
+}
+.ec-woozy:before {
+  content: "🥴";
 }
 .ec-sleeping:before {
   content: "😴";
@@ -287,101 +335,626 @@
 .ec-pouting-cat:before {
   content: "😾";
 }
+.ec-palms-up:before {
+  content: "🤲";
+}
+.ec-palms-up-tone-1:before {
+  content: "🤲🏻";
+}
+.ec-palms-up-tone-2:before {
+  content: "🤲🏼";
+}
+.ec-palms-up-tone-3:before {
+  content: "🤲🏽";
+}
+.ec-palms-up-tone-4:before {
+  content: "🤲🏾";
+}
+.ec-palms-up-tone-5:before {
+  content: "🤲🏿";
+}
 .ec-raised-hands:before {
   content: "🙌";
+}
+.ec-raised-hands-tone-1:before {
+  content: "🙌🏻";
+}
+.ec-raised-hands-tone-2:before {
+  content: "🙌🏼";
+}
+.ec-raised-hands-tone-3:before {
+  content: "🙌🏽";
+}
+.ec-raised-hands-tone-4:before {
+  content: "🙌🏾";
+}
+.ec-raised-hands-tone-5:before {
+  content: "🙌🏿";
 }
 .ec-clap:before {
   content: "👏";
 }
+.ec-clap-tone-1:before {
+  content: "👏🏻";
+}
+.ec-clap-tone-2:before {
+  content: "👏🏼";
+}
+.ec-clap-tone-3:before {
+  content: "👏🏽";
+}
+.ec-clap-tone-4:before {
+  content: "👏🏾";
+}
+.ec-clap-tone-5:before {
+  content: "👏🏿";
+}
 .ec-wave:before {
   content: "👋";
+}
+.ec-wave-tone-1:before {
+  content: "👋🏻";
+}
+.ec-wave-tone-2:before {
+  content: "👋🏼";
+}
+.ec-wave-tone-3:before {
+  content: "👋🏽";
+}
+.ec-wave-tone-4:before {
+  content: "👋🏾";
+}
+.ec-wave-tone-5:before {
+  content: "👋🏿";
 }
 .ec-call-me-hand:before {
   content: "🤙";
 }
+.ec-call-me-hand-tone-1:before {
+  content: "🤙🏻";
+}
+.ec-call-me-hand-tone-2:before {
+  content: "🤙🏼";
+}
+.ec-call-me-hand-tone-3:before {
+  content: "🤙🏽";
+}
+.ec-call-me-hand-tone-4:before {
+  content: "🤙🏾";
+}
+.ec-call-me-hand-tone-5:before {
+  content: "🤙🏿";
+}
 .ec-plus1:before {
   content: "👍";
+}
+.ec-plus1-tone-1:before {
+  content: "👍🏻";
+}
+.ec-plus1-tone-2:before {
+  content: "👍🏼";
+}
+.ec-plus1-tone-3:before {
+  content: "👍🏽";
+}
+.ec-plus1-tone-4:before {
+  content: "👍🏾";
+}
+.ec-plus1-tone-5:before {
+  content: "👍🏿";
 }
 .ec--1:before {
   content: "👎";
 }
+.ec--1-tone-1:before {
+  content: "👎🏻";
+}
+.ec--1-tone-2:before {
+  content: "👎🏼";
+}
+.ec--1-tone-3:before {
+  content: "👎🏽";
+}
+.ec--1-tone-4:before {
+  content: "👎🏾";
+}
+.ec--1-tone-5:before {
+  content: "👎🏿";
+}
 .ec-facepunch:before {
   content: "👊";
+}
+.ec-facepunch-tone-1:before {
+  content: "👊🏻";
+}
+.ec-facepunch-tone-2:before {
+  content: "👊🏼";
+}
+.ec-facepunch-tone-3:before {
+  content: "👊🏽";
+}
+.ec-facepunch-tone-4:before {
+  content: "👊🏾";
+}
+.ec-facepunch-tone-5:before {
+  content: "👊🏿";
 }
 .ec-fist:before {
   content: "✊";
 }
+.ec-fist-tone-1:before {
+  content: "✊🏻";
+}
+.ec-fist-tone-2:before {
+  content: "✊🏼";
+}
+.ec-fist-tone-3:before {
+  content: "✊🏽";
+}
+.ec-fist-tone-4:before {
+  content: "✊🏾";
+}
+.ec-fist-tone-5:before {
+  content: "✊🏿";
+}
 .ec-fist-left:before {
   content: "🤛";
+}
+.ec-fist-left-tone-1:before {
+  content: "🤛🏻";
+}
+.ec-fist-left-tone-2:before {
+  content: "🤛🏼";
+}
+.ec-fist-left-tone-3:before {
+  content: "🤛🏽";
+}
+.ec-fist-left-tone-4:before {
+  content: "🤛🏾";
+}
+.ec-fist-left-tone-5:before {
+  content: "🤛🏿";
 }
 .ec-fist-right:before {
   content: "🤜";
 }
+.ec-fist-right-tone-1:before {
+  content: "🤜🏻";
+}
+.ec-fist-right-tone-2:before {
+  content: "🤜🏼";
+}
+.ec-fist-right-tone-3:before {
+  content: "🤜🏽";
+}
+.ec-fist-right-tone-4:before {
+  content: "🤜🏾";
+}
+.ec-fist-right-tone-5:before {
+  content: "🤜🏿";
+}
 .ec-v:before {
-  content: "✌";
+  content: "✌️";
+}
+.ec-v-tone-1:before {
+  content: "✌🏻";
+}
+.ec-v-tone-2:before {
+  content: "✌🏼";
+}
+.ec-v-tone-3:before {
+  content: "✌🏽";
+}
+.ec-v-tone-4:before {
+  content: "✌🏾";
+}
+.ec-v-tone-5:before {
+  content: "✌🏿";
 }
 .ec-ok-hand:before {
   content: "👌";
 }
+.ec-ok-hand-tone-1:before {
+  content: "👌🏻";
+}
+.ec-ok-hand-tone-2:before {
+  content: "👌🏼";
+}
+.ec-ok-hand-tone-3:before {
+  content: "👌🏽";
+}
+.ec-ok-hand-tone-4:before {
+  content: "👌🏾";
+}
+.ec-ok-hand-tone-5:before {
+  content: "👌🏿";
+}
 .ec-raised-hand:before {
   content: "✋";
+}
+.ec-raised-hand-tone-1:before {
+  content: "✋🏻";
+}
+.ec-raised-hand-tone-2:before {
+  content: "✋🏼";
+}
+.ec-raised-hand-tone-3:before {
+  content: "✋🏽";
+}
+.ec-raised-hand-tone-4:before {
+  content: "✋🏾";
+}
+.ec-raised-hand-tone-5:before {
+  content: "✋🏿";
 }
 .ec-raised-back-of-hand:before {
   content: "🤚";
 }
+.ec-raised-back-of-hand-tone-1:before {
+  content: "🤚🏻";
+}
+.ec-raised-back-of-hand-tone-2:before {
+  content: "🤚🏼";
+}
+.ec-raised-back-of-hand-tone-3:before {
+  content: "🤚🏽";
+}
+.ec-raised-back-of-hand-tone-4:before {
+  content: "🤚🏾";
+}
+.ec-raised-back-of-hand-tone-5:before {
+  content: "🤚🏿";
+}
 .ec-open-hands:before {
   content: "👐";
+}
+.ec-open-hands-tone-1:before {
+  content: "👐🏻";
+}
+.ec-open-hands-tone-2:before {
+  content: "👐🏼";
+}
+.ec-open-hands-tone-3:before {
+  content: "👐🏽";
+}
+.ec-open-hands-tone-4:before {
+  content: "👐🏾";
+}
+.ec-open-hands-tone-5:before {
+  content: "👐🏿";
 }
 .ec-muscle:before {
   content: "💪";
 }
+.ec-muscle-tone-1:before {
+  content: "💪🏻";
+}
+.ec-muscle-tone-2:before {
+  content: "💪🏼";
+}
+.ec-muscle-tone-3:before {
+  content: "💪🏽";
+}
+.ec-muscle-tone-4:before {
+  content: "💪🏾";
+}
+.ec-muscle-tone-5:before {
+  content: "💪🏿";
+}
 .ec-pray:before {
   content: "🙏";
+}
+.ec-pray-tone-1:before {
+  content: "🙏🏻";
+}
+.ec-pray-tone-2:before {
+  content: "🙏🏼";
+}
+.ec-pray-tone-3:before {
+  content: "🙏🏽";
+}
+.ec-pray-tone-4:before {
+  content: "🙏🏾";
+}
+.ec-pray-tone-5:before {
+  content: "🙏🏿";
+}
+.ec-foot:before {
+  content: "🦶";
+}
+.ec-foot-tone-1:before {
+  content: "🦶🏻";
+}
+.ec-foot-tone-2:before {
+  content: "🦶🏼";
+}
+.ec-foot-tone-3:before {
+  content: "🦶🏽";
+}
+.ec-foot-tone-4:before {
+  content: "🦶🏾";
+}
+.ec-foot-tone-5:before {
+  content: "🦶🏿";
+}
+.ec-leg:before {
+  content: "🦵";
+}
+.ec-leg-tone-1:before {
+  content: "🦵🏻";
+}
+.ec-leg-tone-2:before {
+  content: "🦵🏼";
+}
+.ec-leg-tone-3:before {
+  content: "🦵🏽";
+}
+.ec-leg-tone-4:before {
+  content: "🦵🏾";
+}
+.ec-leg-tone-5:before {
+  content: "🦵🏿";
 }
 .ec-handshake:before {
   content: "🤝";
 }
 .ec-point-up:before {
-  content: "☝";
+  content: "☝️";
+}
+.ec-point-up-tone-1:before {
+  content: "☝🏻";
+}
+.ec-point-up-tone-2:before {
+  content: "☝🏼";
+}
+.ec-point-up-tone-3:before {
+  content: "☝🏽";
+}
+.ec-point-up-tone-4:before {
+  content: "☝🏾";
+}
+.ec-point-up-tone-5:before {
+  content: "☝🏿";
 }
 .ec-point-up-2:before {
   content: "👆";
 }
+.ec-point-up-2-tone-1:before {
+  content: "👆🏻";
+}
+.ec-point-up-2-tone-2:before {
+  content: "👆🏼";
+}
+.ec-point-up-2-tone-3:before {
+  content: "👆🏽";
+}
+.ec-point-up-2-tone-4:before {
+  content: "👆🏾";
+}
+.ec-point-up-2-tone-5:before {
+  content: "👆🏿";
+}
 .ec-point-down:before {
   content: "👇";
+}
+.ec-point-down-tone-1:before {
+  content: "👇🏻";
+}
+.ec-point-down-tone-2:before {
+  content: "👇🏼";
+}
+.ec-point-down-tone-3:before {
+  content: "👇🏽";
+}
+.ec-point-down-tone-4:before {
+  content: "👇🏾";
+}
+.ec-point-down-tone-5:before {
+  content: "👇🏿";
 }
 .ec-point-left:before {
   content: "👈";
 }
+.ec-point-left-tone-1:before {
+  content: "👈🏻";
+}
+.ec-point-left-tone-2:before {
+  content: "👈🏼";
+}
+.ec-point-left-tone-3:before {
+  content: "👈🏽";
+}
+.ec-point-left-tone-4:before {
+  content: "👈🏾";
+}
+.ec-point-left-tone-5:before {
+  content: "👈🏿";
+}
 .ec-point-right:before {
   content: "👉";
+}
+.ec-point-right-tone-1:before {
+  content: "👉🏻";
+}
+.ec-point-right-tone-2:before {
+  content: "👉🏼";
+}
+.ec-point-right-tone-3:before {
+  content: "👉🏽";
+}
+.ec-point-right-tone-4:before {
+  content: "👉🏾";
+}
+.ec-point-right-tone-5:before {
+  content: "👉🏿";
 }
 .ec-fu:before {
   content: "🖕";
 }
+.ec-fu-tone-1:before {
+  content: "🖕🏻";
+}
+.ec-fu-tone-2:before {
+  content: "🖕🏼";
+}
+.ec-fu-tone-3:before {
+  content: "🖕🏽";
+}
+.ec-fu-tone-4:before {
+  content: "🖕🏾";
+}
+.ec-fu-tone-5:before {
+  content: "🖕🏿";
+}
 .ec-raised-hand-with-fingers-splayed:before {
-  content: "🖐";
+  content: "🖐️";
+}
+.ec-raised-hand-with-fingers-splayed-tone-1:before {
+  content: "🖐🏻";
+}
+.ec-raised-hand-with-fingers-splayed-tone-2:before {
+  content: "🖐🏼";
+}
+.ec-raised-hand-with-fingers-splayed-tone-3:before {
+  content: "🖐🏽";
+}
+.ec-raised-hand-with-fingers-splayed-tone-4:before {
+  content: "🖐🏾";
+}
+.ec-raised-hand-with-fingers-splayed-tone-5:before {
+  content: "🖐🏿";
+}
+.ec-love-you:before {
+  content: "🤟";
+}
+.ec-love-you-tone-1:before {
+  content: "🤟🏻";
+}
+.ec-love-you-tone-2:before {
+  content: "🤟🏼";
+}
+.ec-love-you-tone-3:before {
+  content: "🤟🏽";
+}
+.ec-love-you-tone-4:before {
+  content: "🤟🏾";
+}
+.ec-love-you-tone-5:before {
+  content: "🤟🏿";
 }
 .ec-metal:before {
   content: "🤘";
 }
+.ec-metal-tone-1:before {
+  content: "🤘🏻";
+}
+.ec-metal-tone-2:before {
+  content: "🤘🏼";
+}
+.ec-metal-tone-3:before {
+  content: "🤘🏽";
+}
+.ec-metal-tone-4:before {
+  content: "🤘🏾";
+}
+.ec-metal-tone-5:before {
+  content: "🤘🏿";
+}
 .ec-crossed-fingers:before {
   content: "🤞";
+}
+.ec-crossed-fingers-tone-1:before {
+  content: "🤞🏻";
+}
+.ec-crossed-fingers-tone-2:before {
+  content: "🤞🏼";
+}
+.ec-crossed-fingers-tone-3:before {
+  content: "🤞🏽";
+}
+.ec-crossed-fingers-tone-4:before {
+  content: "🤞🏾";
+}
+.ec-crossed-fingers-tone-5:before {
+  content: "🤞🏿";
 }
 .ec-vulcan-salute:before {
   content: "🖖";
 }
+.ec-vulcan-salute-tone-1:before {
+  content: "🖖🏻";
+}
+.ec-vulcan-salute-tone-2:before {
+  content: "🖖🏼";
+}
+.ec-vulcan-salute-tone-3:before {
+  content: "🖖🏽";
+}
+.ec-vulcan-salute-tone-4:before {
+  content: "🖖🏾";
+}
+.ec-vulcan-salute-tone-5:before {
+  content: "🖖🏿";
+}
 .ec-writing-hand:before {
-  content: "✍";
+  content: "✍️";
+}
+.ec-writing-hand-tone-1:before {
+  content: "✍🏻";
+}
+.ec-writing-hand-tone-2:before {
+  content: "✍🏼";
+}
+.ec-writing-hand-tone-3:before {
+  content: "✍🏽";
+}
+.ec-writing-hand-tone-4:before {
+  content: "✍🏾";
+}
+.ec-writing-hand-tone-5:before {
+  content: "✍🏿";
 }
 .ec-selfie:before {
   content: "🤳";
 }
+.ec-selfie-tone-1:before {
+  content: "🤳🏻";
+}
+.ec-selfie-tone-2:before {
+  content: "🤳🏼";
+}
+.ec-selfie-tone-3:before {
+  content: "🤳🏽";
+}
+.ec-selfie-tone-4:before {
+  content: "🤳🏾";
+}
+.ec-selfie-tone-5:before {
+  content: "🤳🏿";
+}
 .ec-nail-care:before {
   content: "💅";
 }
+.ec-nail-care-tone-1:before {
+  content: "💅🏻";
+}
+.ec-nail-care-tone-2:before {
+  content: "💅🏼";
+}
+.ec-nail-care-tone-3:before {
+  content: "💅🏽";
+}
+.ec-nail-care-tone-4:before {
+  content: "💅🏾";
+}
+.ec-nail-care-tone-5:before {
+  content: "💅🏿";
+}
 .ec-lips:before {
   content: "👄";
+}
+.ec-tooth:before {
+  content: "🦷";
 }
 .ec-tongue:before {
   content: "👅";
@@ -389,14 +962,47 @@
 .ec-ear:before {
   content: "👂";
 }
+.ec-ear-tone-1:before {
+  content: "👂🏻";
+}
+.ec-ear-tone-2:before {
+  content: "👂🏼";
+}
+.ec-ear-tone-3:before {
+  content: "👂🏽";
+}
+.ec-ear-tone-4:before {
+  content: "👂🏾";
+}
+.ec-ear-tone-5:before {
+  content: "👂🏿";
+}
 .ec-nose:before {
   content: "👃";
 }
+.ec-nose-tone-1:before {
+  content: "👃🏻";
+}
+.ec-nose-tone-2:before {
+  content: "👃🏼";
+}
+.ec-nose-tone-3:before {
+  content: "👃🏽";
+}
+.ec-nose-tone-4:before {
+  content: "👃🏾";
+}
+.ec-nose-tone-5:before {
+  content: "👃🏿";
+}
 .ec-eye:before {
-  content: "👁";
+  content: "👁️";
 }
 .ec-eyes:before {
   content: "👀";
+}
+.ec-brain:before {
+  content: "🧠";
 }
 .ec-bust-in-silhouette:before {
   content: "👤";
@@ -405,88 +1011,1573 @@
   content: "👥";
 }
 .ec-speaking-head:before {
-  content: "🗣";
+  content: "🗣️";
 }
 .ec-baby:before {
   content: "👶";
 }
+.ec-baby-tone-1:before {
+  content: "👶🏻";
+}
+.ec-baby-tone-2:before {
+  content: "👶🏼";
+}
+.ec-baby-tone-3:before {
+  content: "👶🏽";
+}
+.ec-baby-tone-4:before {
+  content: "👶🏾";
+}
+.ec-baby-tone-5:before {
+  content: "👶🏿";
+}
+.ec-child:before {
+  content: "🧒";
+}
+.ec-child-tone-1:before {
+  content: "🧒🏻";
+}
+.ec-child-tone-2:before {
+  content: "🧒🏼";
+}
+.ec-child-tone-3:before {
+  content: "🧒🏽";
+}
+.ec-child-tone-4:before {
+  content: "🧒🏾";
+}
+.ec-child-tone-5:before {
+  content: "🧒🏿";
+}
 .ec-boy:before {
   content: "👦";
+}
+.ec-boy-tone-1:before {
+  content: "👦🏻";
+}
+.ec-boy-tone-2:before {
+  content: "👦🏼";
+}
+.ec-boy-tone-3:before {
+  content: "👦🏽";
+}
+.ec-boy-tone-4:before {
+  content: "👦🏾";
+}
+.ec-boy-tone-5:before {
+  content: "👦🏿";
 }
 .ec-girl:before {
   content: "👧";
 }
+.ec-girl-tone-1:before {
+  content: "👧🏻";
+}
+.ec-girl-tone-2:before {
+  content: "👧🏼";
+}
+.ec-girl-tone-3:before {
+  content: "👧🏽";
+}
+.ec-girl-tone-4:before {
+  content: "👧🏾";
+}
+.ec-girl-tone-5:before {
+  content: "👧🏿";
+}
+.ec-adult:before {
+  content: "🧑";
+}
+.ec-adult-tone-1:before {
+  content: "🧑🏻";
+}
+.ec-adult-tone-2:before {
+  content: "🧑🏼";
+}
+.ec-adult-tone-3:before {
+  content: "🧑🏽";
+}
+.ec-adult-tone-4:before {
+  content: "🧑🏾";
+}
+.ec-adult-tone-5:before {
+  content: "🧑🏿";
+}
 .ec-man:before {
   content: "👨";
+}
+.ec-man-tone-1:before {
+  content: "👨🏻";
+}
+.ec-man-tone-2:before {
+  content: "👨🏼";
+}
+.ec-man-tone-3:before {
+  content: "👨🏽";
+}
+.ec-man-tone-4:before {
+  content: "👨🏾";
+}
+.ec-man-tone-5:before {
+  content: "👨🏿";
 }
 .ec-woman:before {
   content: "👩";
 }
+.ec-woman-tone-1:before {
+  content: "👩🏻";
+}
+.ec-woman-tone-2:before {
+  content: "👩🏼";
+}
+.ec-woman-tone-3:before {
+  content: "👩🏽";
+}
+.ec-woman-tone-4:before {
+  content: "👩🏾";
+}
+.ec-woman-tone-5:before {
+  content: "👩🏿";
+}
+.ec-blonde-woman:before {
+  content: "👱‍♀️";
+}
+.ec-blonde-woman-tone-1:before {
+  content: "👱🏻‍♀️";
+}
+.ec-blonde-woman-tone-2:before {
+  content: "👱🏼‍♀️";
+}
+.ec-blonde-woman-tone-3:before {
+  content: "👱🏽‍♀️";
+}
+.ec-blonde-woman-tone-4:before {
+  content: "👱🏾‍♀️";
+}
+.ec-blonde-woman-tone-5:before {
+  content: "👱🏿‍♀️";
+}
 .ec-blonde-man:before {
   content: "👱";
+}
+.ec-blonde-man-tone-1:before {
+  content: "👱🏻";
+}
+.ec-blonde-man-tone-2:before {
+  content: "👱🏼";
+}
+.ec-blonde-man-tone-3:before {
+  content: "👱🏽";
+}
+.ec-blonde-man-tone-4:before {
+  content: "👱🏾";
+}
+.ec-blonde-man-tone-5:before {
+  content: "👱🏿";
+}
+.ec-bearded-person:before {
+  content: "🧔";
+}
+.ec-bearded-person-tone-1:before {
+  content: "🧔🏻";
+}
+.ec-bearded-person-tone-2:before {
+  content: "🧔🏼";
+}
+.ec-bearded-person-tone-3:before {
+  content: "🧔🏽";
+}
+.ec-bearded-person-tone-4:before {
+  content: "🧔🏾";
+}
+.ec-bearded-person-tone-5:before {
+  content: "🧔🏿";
+}
+.ec-older-adult:before {
+  content: "🧓";
+}
+.ec-older-adult-tone-1:before {
+  content: "🧓🏻";
+}
+.ec-older-adult-tone-2:before {
+  content: "🧓🏼";
+}
+.ec-older-adult-tone-3:before {
+  content: "🧓🏽";
+}
+.ec-older-adult-tone-4:before {
+  content: "🧓🏾";
+}
+.ec-older-adult-tone-5:before {
+  content: "🧓🏿";
 }
 .ec-older-man:before {
   content: "👴";
 }
+.ec-older-man-tone-1:before {
+  content: "👴🏻";
+}
+.ec-older-man-tone-2:before {
+  content: "👴🏼";
+}
+.ec-older-man-tone-3:before {
+  content: "👴🏽";
+}
+.ec-older-man-tone-4:before {
+  content: "👴🏾";
+}
+.ec-older-man-tone-5:before {
+  content: "👴🏿";
+}
 .ec-older-woman:before {
   content: "👵";
+}
+.ec-older-woman-tone-1:before {
+  content: "👵🏻";
+}
+.ec-older-woman-tone-2:before {
+  content: "👵🏼";
+}
+.ec-older-woman-tone-3:before {
+  content: "👵🏽";
+}
+.ec-older-woman-tone-4:before {
+  content: "👵🏾";
+}
+.ec-older-woman-tone-5:before {
+  content: "👵🏿";
 }
 .ec-man-with-gua-pi-mao:before {
   content: "👲";
 }
+.ec-man-with-gua-pi-mao-tone-1:before {
+  content: "👲🏻";
+}
+.ec-man-with-gua-pi-mao-tone-2:before {
+  content: "👲🏼";
+}
+.ec-man-with-gua-pi-mao-tone-3:before {
+  content: "👲🏽";
+}
+.ec-man-with-gua-pi-mao-tone-4:before {
+  content: "👲🏾";
+}
+.ec-man-with-gua-pi-mao-tone-5:before {
+  content: "👲🏿";
+}
+.ec-woman-with-headscarf:before {
+  content: "🧕";
+}
+.ec-woman-with-headscarf-tone-1:before {
+  content: "🧕🏻";
+}
+.ec-woman-with-headscarf-tone-2:before {
+  content: "🧕🏼";
+}
+.ec-woman-with-headscarf-tone-3:before {
+  content: "🧕🏽";
+}
+.ec-woman-with-headscarf-tone-4:before {
+  content: "🧕🏾";
+}
+.ec-woman-with-headscarf-tone-5:before {
+  content: "🧕🏿";
+}
+.ec-woman-with-turban:before {
+  content: "👳‍♀️";
+}
+.ec-woman-with-turban-tone-1:before {
+  content: "👳🏻‍♀️";
+}
+.ec-woman-with-turban-tone-2:before {
+  content: "👳🏼‍♀️";
+}
+.ec-woman-with-turban-tone-3:before {
+  content: "👳🏽‍♀️";
+}
+.ec-woman-with-turban-tone-4:before {
+  content: "👳🏾‍♀️";
+}
+.ec-woman-with-turban-tone-5:before {
+  content: "👳🏿‍♀️";
+}
 .ec-man-with-turban:before {
   content: "👳";
+}
+.ec-man-with-turban-tone-1:before {
+  content: "👳🏻";
+}
+.ec-man-with-turban-tone-2:before {
+  content: "👳🏼";
+}
+.ec-man-with-turban-tone-3:before {
+  content: "👳🏽";
+}
+.ec-man-with-turban-tone-4:before {
+  content: "👳🏾";
+}
+.ec-man-with-turban-tone-5:before {
+  content: "👳🏿";
+}
+.ec-policewoman:before {
+  content: "👮‍♀️";
+}
+.ec-policewoman-tone-1:before {
+  content: "👮🏻‍♀️";
+}
+.ec-policewoman-tone-2:before {
+  content: "👮🏼‍♀️";
+}
+.ec-policewoman-tone-3:before {
+  content: "👮🏽‍♀️";
+}
+.ec-policewoman-tone-4:before {
+  content: "👮🏾‍♀️";
+}
+.ec-policewoman-tone-5:before {
+  content: "👮🏿‍♀️";
 }
 .ec-policeman:before {
   content: "👮";
 }
+.ec-policeman-tone-1:before {
+  content: "👮🏻";
+}
+.ec-policeman-tone-2:before {
+  content: "👮🏼";
+}
+.ec-policeman-tone-3:before {
+  content: "👮🏽";
+}
+.ec-policeman-tone-4:before {
+  content: "👮🏾";
+}
+.ec-policeman-tone-5:before {
+  content: "👮🏿";
+}
+.ec-construction-worker-woman:before {
+  content: "👷‍♀️";
+}
+.ec-construction-worker-woman-tone-1:before {
+  content: "👷🏻‍♀️";
+}
+.ec-construction-worker-woman-tone-2:before {
+  content: "👷🏼‍♀️";
+}
+.ec-construction-worker-woman-tone-3:before {
+  content: "👷🏽‍♀️";
+}
+.ec-construction-worker-woman-tone-4:before {
+  content: "👷🏾‍♀️";
+}
+.ec-construction-worker-woman-tone-5:before {
+  content: "👷🏿‍♀️";
+}
 .ec-construction-worker-man:before {
   content: "👷";
+}
+.ec-construction-worker-man-tone-1:before {
+  content: "👷🏻";
+}
+.ec-construction-worker-man-tone-2:before {
+  content: "👷🏼";
+}
+.ec-construction-worker-man-tone-3:before {
+  content: "👷🏽";
+}
+.ec-construction-worker-man-tone-4:before {
+  content: "👷🏾";
+}
+.ec-construction-worker-man-tone-5:before {
+  content: "👷🏿";
+}
+.ec-guardswoman:before {
+  content: "💂‍♀️";
+}
+.ec-guardswoman-tone-1:before {
+  content: "💂🏻‍♀️";
+}
+.ec-guardswoman-tone-2:before {
+  content: "💂🏼‍♀️";
+}
+.ec-guardswoman-tone-3:before {
+  content: "💂🏽‍♀️";
+}
+.ec-guardswoman-tone-4:before {
+  content: "💂🏾‍♀️";
+}
+.ec-guardswoman-tone-5:before {
+  content: "💂🏿‍♀️";
 }
 .ec-guardsman:before {
   content: "💂";
 }
+.ec-guardsman-tone-1:before {
+  content: "💂🏻";
+}
+.ec-guardsman-tone-2:before {
+  content: "💂🏼";
+}
+.ec-guardsman-tone-3:before {
+  content: "💂🏽";
+}
+.ec-guardsman-tone-4:before {
+  content: "💂🏾";
+}
+.ec-guardsman-tone-5:before {
+  content: "💂🏿";
+}
+.ec-female-detective:before {
+  content: "🕵️‍♀️";
+}
+.ec-female-detective-tone-1:before {
+  content: "🕵🏻‍♀️";
+}
+.ec-female-detective-tone-2:before {
+  content: "🕵🏼‍♀️";
+}
+.ec-female-detective-tone-3:before {
+  content: "🕵🏽‍♀️";
+}
+.ec-female-detective-tone-4:before {
+  content: "🕵🏾‍♀️";
+}
+.ec-female-detective-tone-5:before {
+  content: "🕵🏿‍♀️";
+}
 .ec-male-detective:before {
-  content: "🕵";
+  content: "🕵️";
+}
+.ec-male-detective-tone-1:before {
+  content: "🕵🏻";
+}
+.ec-male-detective-tone-2:before {
+  content: "🕵🏼";
+}
+.ec-male-detective-tone-3:before {
+  content: "🕵🏽";
+}
+.ec-male-detective-tone-4:before {
+  content: "🕵🏾";
+}
+.ec-male-detective-tone-5:before {
+  content: "🕵🏿";
+}
+.ec-woman-health-worker:before {
+  content: "👩‍⚕️";
+}
+.ec-woman-health-worker-tone-1:before {
+  content: "👩🏻‍⚕️";
+}
+.ec-woman-health-worker-tone-2:before {
+  content: "👩🏼‍⚕️";
+}
+.ec-woman-health-worker-tone-3:before {
+  content: "👩🏽‍⚕️";
+}
+.ec-woman-health-worker-tone-4:before {
+  content: "👩🏾‍⚕️";
+}
+.ec-woman-health-worker-tone-5:before {
+  content: "👩🏿‍⚕️";
+}
+.ec-man-health-worker:before {
+  content: "👨‍⚕️";
+}
+.ec-man-health-worker-tone-1:before {
+  content: "👨🏻‍⚕️";
+}
+.ec-man-health-worker-tone-2:before {
+  content: "👨🏼‍⚕️";
+}
+.ec-man-health-worker-tone-3:before {
+  content: "👨🏽‍⚕️";
+}
+.ec-man-health-worker-tone-4:before {
+  content: "👨🏾‍⚕️";
+}
+.ec-man-health-worker-tone-5:before {
+  content: "👨🏿‍⚕️";
+}
+.ec-woman-farmer:before {
+  content: "👩‍🌾";
+}
+.ec-woman-farmer-tone-1:before {
+  content: "👩🏻‍🌾";
+}
+.ec-woman-farmer-tone-2:before {
+  content: "👩🏼‍🌾";
+}
+.ec-woman-farmer-tone-3:before {
+  content: "👩🏽‍🌾";
+}
+.ec-woman-farmer-tone-4:before {
+  content: "👩🏾‍🌾";
+}
+.ec-woman-farmer-tone-5:before {
+  content: "👩🏿‍🌾";
+}
+.ec-man-farmer:before {
+  content: "👨‍🌾";
+}
+.ec-man-farmer-tone-1:before {
+  content: "👨🏻‍🌾";
+}
+.ec-man-farmer-tone-2:before {
+  content: "👨🏼‍🌾";
+}
+.ec-man-farmer-tone-3:before {
+  content: "👨🏽‍🌾";
+}
+.ec-man-farmer-tone-4:before {
+  content: "👨🏾‍🌾";
+}
+.ec-man-farmer-tone-5:before {
+  content: "👨🏿‍🌾";
+}
+.ec-woman-cook:before {
+  content: "👩‍🍳";
+}
+.ec-woman-cook-tone-1:before {
+  content: "👩🏻‍🍳";
+}
+.ec-woman-cook-tone-2:before {
+  content: "👩🏼‍🍳";
+}
+.ec-woman-cook-tone-3:before {
+  content: "👩🏽‍🍳";
+}
+.ec-woman-cook-tone-4:before {
+  content: "👩🏾‍🍳";
+}
+.ec-woman-cook-tone-5:before {
+  content: "👩🏿‍🍳";
+}
+.ec-man-cook:before {
+  content: "👨‍🍳";
+}
+.ec-man-cook-tone-1:before {
+  content: "👨🏻‍🍳";
+}
+.ec-man-cook-tone-2:before {
+  content: "👨🏼‍🍳";
+}
+.ec-man-cook-tone-3:before {
+  content: "👨🏽‍🍳";
+}
+.ec-man-cook-tone-4:before {
+  content: "👨🏾‍🍳";
+}
+.ec-man-cook-tone-5:before {
+  content: "👨🏿‍🍳";
+}
+.ec-woman-student:before {
+  content: "👩‍🎓";
+}
+.ec-woman-student-tone-1:before {
+  content: "👩🏻‍🎓";
+}
+.ec-woman-student-tone-2:before {
+  content: "👩🏼‍🎓";
+}
+.ec-woman-student-tone-3:before {
+  content: "👩🏽‍🎓";
+}
+.ec-woman-student-tone-4:before {
+  content: "👩🏾‍🎓";
+}
+.ec-woman-student-tone-5:before {
+  content: "👩🏿‍🎓";
+}
+.ec-man-student:before {
+  content: "👨‍🎓";
+}
+.ec-man-student-tone-1:before {
+  content: "👨🏻‍🎓";
+}
+.ec-man-student-tone-2:before {
+  content: "👨🏼‍🎓";
+}
+.ec-man-student-tone-3:before {
+  content: "👨🏽‍🎓";
+}
+.ec-man-student-tone-4:before {
+  content: "👨🏾‍🎓";
+}
+.ec-man-student-tone-5:before {
+  content: "👨🏿‍🎓";
+}
+.ec-woman-singer:before {
+  content: "👩‍🎤";
+}
+.ec-woman-singer-tone-1:before {
+  content: "👩🏻‍🎤";
+}
+.ec-woman-singer-tone-2:before {
+  content: "👩🏼‍🎤";
+}
+.ec-woman-singer-tone-3:before {
+  content: "👩🏽‍🎤";
+}
+.ec-woman-singer-tone-4:before {
+  content: "👩🏾‍🎤";
+}
+.ec-woman-singer-tone-5:before {
+  content: "👩🏿‍🎤";
+}
+.ec-man-singer:before {
+  content: "👨‍🎤";
+}
+.ec-man-singer-tone-1:before {
+  content: "👨🏻‍🎤";
+}
+.ec-man-singer-tone-2:before {
+  content: "👨🏼‍🎤";
+}
+.ec-man-singer-tone-3:before {
+  content: "👨🏽‍🎤";
+}
+.ec-man-singer-tone-4:before {
+  content: "👨🏾‍🎤";
+}
+.ec-man-singer-tone-5:before {
+  content: "👨🏿‍🎤";
+}
+.ec-woman-teacher:before {
+  content: "👩‍🏫";
+}
+.ec-woman-teacher-tone-1:before {
+  content: "👩🏻‍🏫";
+}
+.ec-woman-teacher-tone-2:before {
+  content: "👩🏼‍🏫";
+}
+.ec-woman-teacher-tone-3:before {
+  content: "👩🏽‍🏫";
+}
+.ec-woman-teacher-tone-4:before {
+  content: "👩🏾‍🏫";
+}
+.ec-woman-teacher-tone-5:before {
+  content: "👩🏿‍🏫";
+}
+.ec-man-teacher:before {
+  content: "👨‍🏫";
+}
+.ec-man-teacher-tone-1:before {
+  content: "👨🏻‍🏫";
+}
+.ec-man-teacher-tone-2:before {
+  content: "👨🏼‍🏫";
+}
+.ec-man-teacher-tone-3:before {
+  content: "👨🏽‍🏫";
+}
+.ec-man-teacher-tone-4:before {
+  content: "👨🏾‍🏫";
+}
+.ec-man-teacher-tone-5:before {
+  content: "👨🏿‍🏫";
+}
+.ec-woman-factory-worker:before {
+  content: "👩‍🏭";
+}
+.ec-woman-factory-worker-tone-1:before {
+  content: "👩🏻‍🏭";
+}
+.ec-woman-factory-worker-tone-2:before {
+  content: "👩🏼‍🏭";
+}
+.ec-woman-factory-worker-tone-3:before {
+  content: "👩🏽‍🏭";
+}
+.ec-woman-factory-worker-tone-4:before {
+  content: "👩🏾‍🏭";
+}
+.ec-woman-factory-worker-tone-5:before {
+  content: "👩🏿‍🏭";
+}
+.ec-man-factory-worker:before {
+  content: "👨‍🏭";
+}
+.ec-man-factory-worker-tone-1:before {
+  content: "👨🏻‍🏭";
+}
+.ec-man-factory-worker-tone-2:before {
+  content: "👨🏼‍🏭";
+}
+.ec-man-factory-worker-tone-3:before {
+  content: "👨🏽‍🏭";
+}
+.ec-man-factory-worker-tone-4:before {
+  content: "👨🏾‍🏭";
+}
+.ec-man-factory-worker-tone-5:before {
+  content: "👨🏿‍🏭";
+}
+.ec-woman-technologist:before {
+  content: "👩‍💻";
+}
+.ec-woman-technologist-tone-1:before {
+  content: "👩🏻‍💻";
+}
+.ec-woman-technologist-tone-2:before {
+  content: "👩🏼‍💻";
+}
+.ec-woman-technologist-tone-3:before {
+  content: "👩🏽‍💻";
+}
+.ec-woman-technologist-tone-4:before {
+  content: "👩🏾‍💻";
+}
+.ec-woman-technologist-tone-5:before {
+  content: "👩🏿‍💻";
+}
+.ec-man-technologist:before {
+  content: "👨‍💻";
+}
+.ec-man-technologist-tone-1:before {
+  content: "👨🏻‍💻";
+}
+.ec-man-technologist-tone-2:before {
+  content: "👨🏼‍💻";
+}
+.ec-man-technologist-tone-3:before {
+  content: "👨🏽‍💻";
+}
+.ec-man-technologist-tone-4:before {
+  content: "👨🏾‍💻";
+}
+.ec-man-technologist-tone-5:before {
+  content: "👨🏿‍💻";
+}
+.ec-woman-office-worker:before {
+  content: "👩‍💼";
+}
+.ec-woman-office-worker-tone-1:before {
+  content: "👩🏻‍💼";
+}
+.ec-woman-office-worker-tone-2:before {
+  content: "👩🏼‍💼";
+}
+.ec-woman-office-worker-tone-3:before {
+  content: "👩🏽‍💼";
+}
+.ec-woman-office-worker-tone-4:before {
+  content: "👩🏾‍💼";
+}
+.ec-woman-office-worker-tone-5:before {
+  content: "👩🏿‍💼";
+}
+.ec-man-office-worker:before {
+  content: "👨‍💼";
+}
+.ec-man-office-worker-tone-1:before {
+  content: "👨🏻‍💼";
+}
+.ec-man-office-worker-tone-2:before {
+  content: "👨🏼‍💼";
+}
+.ec-man-office-worker-tone-3:before {
+  content: "👨🏽‍💼";
+}
+.ec-man-office-worker-tone-4:before {
+  content: "👨🏾‍💼";
+}
+.ec-man-office-worker-tone-5:before {
+  content: "👨🏿‍💼";
+}
+.ec-woman-mechanic:before {
+  content: "👩‍🔧";
+}
+.ec-woman-mechanic-tone-1:before {
+  content: "👩🏻‍🔧";
+}
+.ec-woman-mechanic-tone-2:before {
+  content: "👩🏼‍🔧";
+}
+.ec-woman-mechanic-tone-3:before {
+  content: "👩🏽‍🔧";
+}
+.ec-woman-mechanic-tone-4:before {
+  content: "👩🏾‍🔧";
+}
+.ec-woman-mechanic-tone-5:before {
+  content: "👩🏿‍🔧";
+}
+.ec-man-mechanic:before {
+  content: "👨‍🔧";
+}
+.ec-man-mechanic-tone-1:before {
+  content: "👨🏻‍🔧";
+}
+.ec-man-mechanic-tone-2:before {
+  content: "👨🏼‍🔧";
+}
+.ec-man-mechanic-tone-3:before {
+  content: "👨🏽‍🔧";
+}
+.ec-man-mechanic-tone-4:before {
+  content: "👨🏾‍🔧";
+}
+.ec-man-mechanic-tone-5:before {
+  content: "👨🏿‍🔧";
+}
+.ec-woman-scientist:before {
+  content: "👩‍🔬";
+}
+.ec-woman-scientist-tone-1:before {
+  content: "👩🏻‍🔬";
+}
+.ec-woman-scientist-tone-2:before {
+  content: "👩🏼‍🔬";
+}
+.ec-woman-scientist-tone-3:before {
+  content: "👩🏽‍🔬";
+}
+.ec-woman-scientist-tone-4:before {
+  content: "👩🏾‍🔬";
+}
+.ec-woman-scientist-tone-5:before {
+  content: "👩🏿‍🔬";
+}
+.ec-man-scientist:before {
+  content: "👨‍🔬";
+}
+.ec-man-scientist-tone-1:before {
+  content: "👨🏻‍🔬";
+}
+.ec-man-scientist-tone-2:before {
+  content: "👨🏼‍🔬";
+}
+.ec-man-scientist-tone-3:before {
+  content: "👨🏽‍🔬";
+}
+.ec-man-scientist-tone-4:before {
+  content: "👨🏾‍🔬";
+}
+.ec-man-scientist-tone-5:before {
+  content: "👨🏿‍🔬";
+}
+.ec-woman-artist:before {
+  content: "👩‍🎨";
+}
+.ec-woman-artist-tone-1:before {
+  content: "👩🏻‍🎨";
+}
+.ec-woman-artist-tone-2:before {
+  content: "👩🏼‍🎨";
+}
+.ec-woman-artist-tone-3:before {
+  content: "👩🏽‍🎨";
+}
+.ec-woman-artist-tone-4:before {
+  content: "👩🏾‍🎨";
+}
+.ec-woman-artist-tone-5:before {
+  content: "👩🏿‍🎨";
+}
+.ec-man-artist:before {
+  content: "👨‍🎨";
+}
+.ec-man-artist-tone-1:before {
+  content: "👨🏻‍🎨";
+}
+.ec-man-artist-tone-2:before {
+  content: "👨🏼‍🎨";
+}
+.ec-man-artist-tone-3:before {
+  content: "👨🏽‍🎨";
+}
+.ec-man-artist-tone-4:before {
+  content: "👨🏾‍🎨";
+}
+.ec-man-artist-tone-5:before {
+  content: "👨🏿‍🎨";
+}
+.ec-woman-firefighter:before {
+  content: "👩‍🚒";
+}
+.ec-woman-firefighter-tone-1:before {
+  content: "👩🏻‍🚒";
+}
+.ec-woman-firefighter-tone-2:before {
+  content: "👩🏼‍🚒";
+}
+.ec-woman-firefighter-tone-3:before {
+  content: "👩🏽‍🚒";
+}
+.ec-woman-firefighter-tone-4:before {
+  content: "👩🏾‍🚒";
+}
+.ec-woman-firefighter-tone-5:before {
+  content: "👩🏿‍🚒";
+}
+.ec-man-firefighter:before {
+  content: "👨‍🚒";
+}
+.ec-man-firefighter-tone-1:before {
+  content: "👨🏻‍🚒";
+}
+.ec-man-firefighter-tone-2:before {
+  content: "👨🏼‍🚒";
+}
+.ec-man-firefighter-tone-3:before {
+  content: "👨🏽‍🚒";
+}
+.ec-man-firefighter-tone-4:before {
+  content: "👨🏾‍🚒";
+}
+.ec-man-firefighter-tone-5:before {
+  content: "👨🏿‍🚒";
+}
+.ec-woman-pilot:before {
+  content: "👩‍✈️";
+}
+.ec-woman-pilot-tone-1:before {
+  content: "👩🏻‍✈️";
+}
+.ec-woman-pilot-tone-2:before {
+  content: "👩🏼‍✈️";
+}
+.ec-woman-pilot-tone-3:before {
+  content: "👩🏽‍✈️";
+}
+.ec-woman-pilot-tone-4:before {
+  content: "👩🏾‍✈️";
+}
+.ec-woman-pilot-tone-5:before {
+  content: "👩🏿‍✈️";
+}
+.ec-man-pilot:before {
+  content: "👨‍✈️";
+}
+.ec-man-pilot-tone-1:before {
+  content: "👨🏻‍✈️";
+}
+.ec-man-pilot-tone-2:before {
+  content: "👨🏼‍✈️";
+}
+.ec-man-pilot-tone-3:before {
+  content: "👨🏽‍✈️";
+}
+.ec-man-pilot-tone-4:before {
+  content: "👨🏾‍✈️";
+}
+.ec-man-pilot-tone-5:before {
+  content: "👨🏿‍✈️";
+}
+.ec-woman-astronaut:before {
+  content: "👩‍🚀";
+}
+.ec-woman-astronaut-tone-1:before {
+  content: "👩🏻‍🚀";
+}
+.ec-woman-astronaut-tone-2:before {
+  content: "👩🏼‍🚀";
+}
+.ec-woman-astronaut-tone-3:before {
+  content: "👩🏽‍🚀";
+}
+.ec-woman-astronaut-tone-4:before {
+  content: "👩🏾‍🚀";
+}
+.ec-woman-astronaut-tone-5:before {
+  content: "👩🏿‍🚀";
+}
+.ec-man-astronaut:before {
+  content: "👨‍🚀";
+}
+.ec-man-astronaut-tone-1:before {
+  content: "👨🏻‍🚀";
+}
+.ec-man-astronaut-tone-2:before {
+  content: "👨🏼‍🚀";
+}
+.ec-man-astronaut-tone-3:before {
+  content: "👨🏽‍🚀";
+}
+.ec-man-astronaut-tone-4:before {
+  content: "👨🏾‍🚀";
+}
+.ec-man-astronaut-tone-5:before {
+  content: "👨🏿‍🚀";
+}
+.ec-woman-judge:before {
+  content: "👩‍⚖️";
+}
+.ec-woman-judge-tone-1:before {
+  content: "👩🏻‍⚖️";
+}
+.ec-woman-judge-tone-2:before {
+  content: "👩🏼‍⚖️";
+}
+.ec-woman-judge-tone-3:before {
+  content: "👩🏽‍⚖️";
+}
+.ec-woman-judge-tone-4:before {
+  content: "👩🏾‍⚖️";
+}
+.ec-woman-judge-tone-5:before {
+  content: "👩🏿‍⚖️";
+}
+.ec-man-judge:before {
+  content: "👨‍⚖️";
+}
+.ec-man-judge-tone-1:before {
+  content: "👨🏻‍⚖️";
+}
+.ec-man-judge-tone-2:before {
+  content: "👨🏼‍⚖️";
+}
+.ec-man-judge-tone-3:before {
+  content: "👨🏽‍⚖️";
+}
+.ec-man-judge-tone-4:before {
+  content: "👨🏾‍⚖️";
+}
+.ec-man-judge-tone-5:before {
+  content: "👨🏿‍⚖️";
+}
+.ec-woman-superhero:before {
+  content: "🦸‍♀️";
+}
+.ec-woman-superhero-tone-1:before {
+  content: "🦸🏻‍♀️";
+}
+.ec-woman-superhero-tone-2:before {
+  content: "🦸🏼‍♀️";
+}
+.ec-woman-superhero-tone-3:before {
+  content: "🦸🏽‍♀️";
+}
+.ec-woman-superhero-tone-4:before {
+  content: "🦸🏾‍♀️";
+}
+.ec-woman-superhero-tone-5:before {
+  content: "🦸🏿‍♀️";
+}
+.ec-man-superhero:before {
+  content: "🦸‍♂️";
+}
+.ec-man-superhero-tone-1:before {
+  content: "🦸🏻‍♂️";
+}
+.ec-man-superhero-tone-2:before {
+  content: "🦸🏼‍♂️";
+}
+.ec-man-superhero-tone-3:before {
+  content: "🦸🏽‍♂️";
+}
+.ec-man-superhero-tone-4:before {
+  content: "🦸🏾‍♂️";
+}
+.ec-man-superhero-tone-5:before {
+  content: "🦸🏿‍♂️";
+}
+.ec-woman-supervillain:before {
+  content: "🦹‍♀️";
+}
+.ec-woman-supervillain-tone-1:before {
+  content: "🦹🏻‍♀️";
+}
+.ec-woman-supervillain-tone-2:before {
+  content: "🦹🏼‍♀️";
+}
+.ec-woman-supervillain-tone-3:before {
+  content: "🦹🏽‍♀️";
+}
+.ec-woman-supervillain-tone-4:before {
+  content: "🦹🏾‍♀️";
+}
+.ec-woman-supervillain-tone-5:before {
+  content: "🦹🏿‍♀️";
+}
+.ec-man-supervillain:before {
+  content: "🦹‍♂️";
+}
+.ec-man-supervillain-tone-1:before {
+  content: "🦹🏻‍♂️";
+}
+.ec-man-supervillain-tone-2:before {
+  content: "🦹🏼‍♂️";
+}
+.ec-man-supervillain-tone-3:before {
+  content: "🦹🏽‍♂️";
+}
+.ec-man-supervillain-tone-4:before {
+  content: "🦹🏾‍♂️";
+}
+.ec-man-supervillain-tone-5:before {
+  content: "🦹🏿‍♂️";
 }
 .ec-mrs-claus:before {
   content: "🤶";
 }
+.ec-mrs-claus-tone-1:before {
+  content: "🤶🏻";
+}
+.ec-mrs-claus-tone-2:before {
+  content: "🤶🏼";
+}
+.ec-mrs-claus-tone-3:before {
+  content: "🤶🏽";
+}
+.ec-mrs-claus-tone-4:before {
+  content: "🤶🏾";
+}
+.ec-mrs-claus-tone-5:before {
+  content: "🤶🏿";
+}
 .ec-santa:before {
   content: "🎅";
+}
+.ec-santa-tone-1:before {
+  content: "🎅🏻";
+}
+.ec-santa-tone-2:before {
+  content: "🎅🏼";
+}
+.ec-santa-tone-3:before {
+  content: "🎅🏽";
+}
+.ec-santa-tone-4:before {
+  content: "🎅🏾";
+}
+.ec-santa-tone-5:before {
+  content: "🎅🏿";
+}
+.ec-sorceress:before {
+  content: "🧙‍♀️";
+}
+.ec-sorceress-tone-1:before {
+  content: "🧙🏻‍♀️";
+}
+.ec-sorceress-tone-2:before {
+  content: "🧙🏼‍♀️";
+}
+.ec-sorceress-tone-3:before {
+  content: "🧙🏽‍♀️";
+}
+.ec-sorceress-tone-4:before {
+  content: "🧙🏾‍♀️";
+}
+.ec-sorceress-tone-5:before {
+  content: "🧙🏿‍♀️";
+}
+.ec-wizard:before {
+  content: "🧙‍♂️";
+}
+.ec-wizard-tone-1:before {
+  content: "🧙🏻‍♂️";
+}
+.ec-wizard-tone-2:before {
+  content: "🧙🏼‍♂️";
+}
+.ec-wizard-tone-3:before {
+  content: "🧙🏽‍♂️";
+}
+.ec-wizard-tone-4:before {
+  content: "🧙🏾‍♂️";
+}
+.ec-wizard-tone-5:before {
+  content: "🧙🏿‍♂️";
+}
+.ec-woman-elf:before {
+  content: "🧝‍♀️";
+}
+.ec-woman-elf-tone-1:before {
+  content: "🧝🏻‍♀️";
+}
+.ec-woman-elf-tone-2:before {
+  content: "🧝🏼‍♀️";
+}
+.ec-woman-elf-tone-3:before {
+  content: "🧝🏽‍♀️";
+}
+.ec-woman-elf-tone-4:before {
+  content: "🧝🏾‍♀️";
+}
+.ec-woman-elf-tone-5:before {
+  content: "🧝🏿‍♀️";
+}
+.ec-man-elf:before {
+  content: "🧝‍♂️";
+}
+.ec-man-elf-tone-1:before {
+  content: "🧝🏻‍♂️";
+}
+.ec-man-elf-tone-2:before {
+  content: "🧝🏼‍♂️";
+}
+.ec-man-elf-tone-3:before {
+  content: "🧝🏽‍♂️";
+}
+.ec-man-elf-tone-4:before {
+  content: "🧝🏾‍♂️";
+}
+.ec-man-elf-tone-5:before {
+  content: "🧝🏿‍♂️";
+}
+.ec-woman-vampire:before {
+  content: "🧛‍♀️";
+}
+.ec-woman-vampire-tone-1:before {
+  content: "🧛🏻‍♀️";
+}
+.ec-woman-vampire-tone-2:before {
+  content: "🧛🏼‍♀️";
+}
+.ec-woman-vampire-tone-3:before {
+  content: "🧛🏽‍♀️";
+}
+.ec-woman-vampire-tone-4:before {
+  content: "🧛🏾‍♀️";
+}
+.ec-woman-vampire-tone-5:before {
+  content: "🧛🏿‍♀️";
+}
+.ec-man-vampire:before {
+  content: "🧛‍♂️";
+}
+.ec-man-vampire-tone-1:before {
+  content: "🧛🏻‍♂️";
+}
+.ec-man-vampire-tone-2:before {
+  content: "🧛🏼‍♂️";
+}
+.ec-man-vampire-tone-3:before {
+  content: "🧛🏽‍♂️";
+}
+.ec-man-vampire-tone-4:before {
+  content: "🧛🏾‍♂️";
+}
+.ec-man-vampire-tone-5:before {
+  content: "🧛🏿‍♂️";
+}
+.ec-woman-zombie:before {
+  content: "🧟‍♀️";
+}
+.ec-man-zombie:before {
+  content: "🧟‍♂️";
+}
+.ec-woman-genie:before {
+  content: "🧞‍♀️";
+}
+.ec-man-genie:before {
+  content: "🧞‍♂️";
+}
+.ec-mermaid:before {
+  content: "🧜‍♀️";
+}
+.ec-mermaid-tone-1:before {
+  content: "🧜🏻‍♀️";
+}
+.ec-mermaid-tone-2:before {
+  content: "🧜🏼‍♀️";
+}
+.ec-mermaid-tone-3:before {
+  content: "🧜🏽‍♀️";
+}
+.ec-mermaid-tone-4:before {
+  content: "🧜🏾‍♀️";
+}
+.ec-mermaid-tone-5:before {
+  content: "🧜🏿‍♀️";
+}
+.ec-merman:before {
+  content: "🧜‍♂️";
+}
+.ec-merman-tone-1:before {
+  content: "🧜🏻‍♂️";
+}
+.ec-merman-tone-2:before {
+  content: "🧜🏼‍♂️";
+}
+.ec-merman-tone-3:before {
+  content: "🧜🏽‍♂️";
+}
+.ec-merman-tone-4:before {
+  content: "🧜🏾‍♂️";
+}
+.ec-merman-tone-5:before {
+  content: "🧜🏿‍♂️";
+}
+.ec-woman-fairy:before {
+  content: "🧚‍♀️";
+}
+.ec-woman-fairy-tone-1:before {
+  content: "🧚🏻‍♀️";
+}
+.ec-woman-fairy-tone-2:before {
+  content: "🧚🏼‍♀️";
+}
+.ec-woman-fairy-tone-3:before {
+  content: "🧚🏽‍♀️";
+}
+.ec-woman-fairy-tone-4:before {
+  content: "🧚🏾‍♀️";
+}
+.ec-woman-fairy-tone-5:before {
+  content: "🧚🏿‍♀️";
+}
+.ec-man-fairy:before {
+  content: "🧚‍♂️";
+}
+.ec-man-fairy-tone-1:before {
+  content: "🧚🏻‍♂️";
+}
+.ec-man-fairy-tone-2:before {
+  content: "🧚🏼‍♂️";
+}
+.ec-man-fairy-tone-3:before {
+  content: "🧚🏽‍♂️";
+}
+.ec-man-fairy-tone-4:before {
+  content: "🧚🏾‍♂️";
+}
+.ec-man-fairy-tone-5:before {
+  content: "🧚🏿‍♂️";
 }
 .ec-angel:before {
   content: "👼";
 }
+.ec-angel-tone-1:before {
+  content: "👼🏻";
+}
+.ec-angel-tone-2:before {
+  content: "👼🏼";
+}
+.ec-angel-tone-3:before {
+  content: "👼🏽";
+}
+.ec-angel-tone-4:before {
+  content: "👼🏾";
+}
+.ec-angel-tone-5:before {
+  content: "👼🏿";
+}
 .ec-pregnant-woman:before {
   content: "🤰";
+}
+.ec-pregnant-woman-tone-1:before {
+  content: "🤰🏻";
+}
+.ec-pregnant-woman-tone-2:before {
+  content: "🤰🏼";
+}
+.ec-pregnant-woman-tone-3:before {
+  content: "🤰🏽";
+}
+.ec-pregnant-woman-tone-4:before {
+  content: "🤰🏾";
+}
+.ec-pregnant-woman-tone-5:before {
+  content: "🤰🏿";
+}
+.ec-breastfeeding:before {
+  content: "🤱";
+}
+.ec-breastfeeding-tone-1:before {
+  content: "🤱🏻";
+}
+.ec-breastfeeding-tone-2:before {
+  content: "🤱🏼";
+}
+.ec-breastfeeding-tone-3:before {
+  content: "🤱🏽";
+}
+.ec-breastfeeding-tone-4:before {
+  content: "🤱🏾";
+}
+.ec-breastfeeding-tone-5:before {
+  content: "🤱🏿";
 }
 .ec-princess:before {
   content: "👸";
 }
+.ec-princess-tone-1:before {
+  content: "👸🏻";
+}
+.ec-princess-tone-2:before {
+  content: "👸🏼";
+}
+.ec-princess-tone-3:before {
+  content: "👸🏽";
+}
+.ec-princess-tone-4:before {
+  content: "👸🏾";
+}
+.ec-princess-tone-5:before {
+  content: "👸🏿";
+}
 .ec-prince:before {
   content: "🤴";
+}
+.ec-prince-tone-1:before {
+  content: "🤴🏻";
+}
+.ec-prince-tone-2:before {
+  content: "🤴🏼";
+}
+.ec-prince-tone-3:before {
+  content: "🤴🏽";
+}
+.ec-prince-tone-4:before {
+  content: "🤴🏾";
+}
+.ec-prince-tone-5:before {
+  content: "🤴🏿";
 }
 .ec-bride-with-veil:before {
   content: "👰";
 }
+.ec-bride-with-veil-tone-1:before {
+  content: "👰🏻";
+}
+.ec-bride-with-veil-tone-2:before {
+  content: "👰🏼";
+}
+.ec-bride-with-veil-tone-3:before {
+  content: "👰🏽";
+}
+.ec-bride-with-veil-tone-4:before {
+  content: "👰🏾";
+}
+.ec-bride-with-veil-tone-5:before {
+  content: "👰🏿";
+}
 .ec-man-in-tuxedo:before {
   content: "🤵";
+}
+.ec-man-in-tuxedo-tone-1:before {
+  content: "🤵🏻";
+}
+.ec-man-in-tuxedo-tone-2:before {
+  content: "🤵🏼";
+}
+.ec-man-in-tuxedo-tone-3:before {
+  content: "🤵🏽";
+}
+.ec-man-in-tuxedo-tone-4:before {
+  content: "🤵🏾";
+}
+.ec-man-in-tuxedo-tone-5:before {
+  content: "🤵🏿";
+}
+.ec-running-woman:before {
+  content: "🏃‍♀️";
+}
+.ec-running-woman-tone-1:before {
+  content: "🏃🏻‍♀️";
+}
+.ec-running-woman-tone-2:before {
+  content: "🏃🏼‍♀️";
+}
+.ec-running-woman-tone-3:before {
+  content: "🏃🏽‍♀️";
+}
+.ec-running-woman-tone-4:before {
+  content: "🏃🏾‍♀️";
+}
+.ec-running-woman-tone-5:before {
+  content: "🏃🏿‍♀️";
 }
 .ec-running-man:before {
   content: "🏃";
 }
+.ec-running-man-tone-1:before {
+  content: "🏃🏻";
+}
+.ec-running-man-tone-2:before {
+  content: "🏃🏼";
+}
+.ec-running-man-tone-3:before {
+  content: "🏃🏽";
+}
+.ec-running-man-tone-4:before {
+  content: "🏃🏾";
+}
+.ec-running-man-tone-5:before {
+  content: "🏃🏿";
+}
+.ec-walking-woman:before {
+  content: "🚶‍♀️";
+}
+.ec-walking-woman-tone-1:before {
+  content: "🚶🏻‍♀️";
+}
+.ec-walking-woman-tone-2:before {
+  content: "🚶🏼‍♀️";
+}
+.ec-walking-woman-tone-3:before {
+  content: "🚶🏽‍♀️";
+}
+.ec-walking-woman-tone-4:before {
+  content: "🚶🏾‍♀️";
+}
+.ec-walking-woman-tone-5:before {
+  content: "🚶🏿‍♀️";
+}
 .ec-walking-man:before {
   content: "🚶";
+}
+.ec-walking-man-tone-1:before {
+  content: "🚶🏻";
+}
+.ec-walking-man-tone-2:before {
+  content: "🚶🏼";
+}
+.ec-walking-man-tone-3:before {
+  content: "🚶🏽";
+}
+.ec-walking-man-tone-4:before {
+  content: "🚶🏾";
+}
+.ec-walking-man-tone-5:before {
+  content: "🚶🏿";
 }
 .ec-dancer:before {
   content: "💃";
 }
+.ec-dancer-tone-1:before {
+  content: "💃🏻";
+}
+.ec-dancer-tone-2:before {
+  content: "💃🏼";
+}
+.ec-dancer-tone-3:before {
+  content: "💃🏽";
+}
+.ec-dancer-tone-4:before {
+  content: "💃🏾";
+}
+.ec-dancer-tone-5:before {
+  content: "💃🏿";
+}
 .ec-man-dancing:before {
   content: "🕺";
 }
+.ec-man-dancing-tone-1:before {
+  content: "🕺🏻";
+}
+.ec-man-dancing-tone-2:before {
+  content: "🕺🏼";
+}
+.ec-man-dancing-tone-3:before {
+  content: "🕺🏽";
+}
+.ec-man-dancing-tone-4:before {
+  content: "🕺🏾";
+}
+.ec-man-dancing-tone-5:before {
+  content: "🕺🏿";
+}
 .ec-dancing-women:before {
   content: "👯";
+}
+.ec-dancing-men:before {
+  content: "👯‍♂️";
 }
 .ec-couple:before {
   content: "👫";
@@ -497,47 +2588,542 @@
 .ec-two-women-holding-hands:before {
   content: "👭";
 }
+.ec-bowing-woman:before {
+  content: "🙇‍♀️";
+}
+.ec-bowing-woman-tone-1:before {
+  content: "🙇🏻‍♀️";
+}
+.ec-bowing-woman-tone-2:before {
+  content: "🙇🏼‍♀️";
+}
+.ec-bowing-woman-tone-3:before {
+  content: "🙇🏽‍♀️";
+}
+.ec-bowing-woman-tone-4:before {
+  content: "🙇🏾‍♀️";
+}
+.ec-bowing-woman-tone-5:before {
+  content: "🙇🏿‍♀️";
+}
 .ec-bowing-man:before {
   content: "🙇";
 }
+.ec-bowing-man-tone-1:before {
+  content: "🙇🏻";
+}
+.ec-bowing-man-tone-2:before {
+  content: "🙇🏼";
+}
+.ec-bowing-man-tone-3:before {
+  content: "🙇🏽";
+}
+.ec-bowing-man-tone-4:before {
+  content: "🙇🏾";
+}
+.ec-bowing-man-tone-5:before {
+  content: "🙇🏿";
+}
 .ec-man-facepalming:before {
-  content: "🤦";
+  content: "🤦‍♂️";
+}
+.ec-man-facepalming-tone-1:before {
+  content: "🤦🏻‍♂️";
+}
+.ec-man-facepalming-tone-2:before {
+  content: "🤦🏼‍♂️";
+}
+.ec-man-facepalming-tone-3:before {
+  content: "🤦🏽‍♂️";
+}
+.ec-man-facepalming-tone-4:before {
+  content: "🤦🏾‍♂️";
+}
+.ec-man-facepalming-tone-5:before {
+  content: "🤦🏿‍♂️";
+}
+.ec-woman-facepalming:before {
+  content: "🤦‍♀️";
+}
+.ec-woman-facepalming-tone-1:before {
+  content: "🤦🏻‍♀️";
+}
+.ec-woman-facepalming-tone-2:before {
+  content: "🤦🏼‍♀️";
+}
+.ec-woman-facepalming-tone-3:before {
+  content: "🤦🏽‍♀️";
+}
+.ec-woman-facepalming-tone-4:before {
+  content: "🤦🏾‍♀️";
+}
+.ec-woman-facepalming-tone-5:before {
+  content: "🤦🏿‍♀️";
 }
 .ec-woman-shrugging:before {
   content: "🤷";
 }
+.ec-woman-shrugging-tone-1:before {
+  content: "🤷🏻";
+}
+.ec-woman-shrugging-tone-2:before {
+  content: "🤷🏼";
+}
+.ec-woman-shrugging-tone-3:before {
+  content: "🤷🏽";
+}
+.ec-woman-shrugging-tone-4:before {
+  content: "🤷🏾";
+}
+.ec-woman-shrugging-tone-5:before {
+  content: "🤷🏿";
+}
+.ec-man-shrugging:before {
+  content: "🤷‍♂️";
+}
+.ec-man-shrugging-tone-1:before {
+  content: "🤷🏻‍♂️";
+}
+.ec-man-shrugging-tone-2:before {
+  content: "🤷🏼‍♂️";
+}
+.ec-man-shrugging-tone-3:before {
+  content: "🤷🏽‍♂️";
+}
+.ec-man-shrugging-tone-4:before {
+  content: "🤷🏾‍♂️";
+}
+.ec-man-shrugging-tone-5:before {
+  content: "🤷🏿‍♂️";
+}
 .ec-tipping-hand-woman:before {
   content: "💁";
+}
+.ec-tipping-hand-woman-tone-1:before {
+  content: "💁🏻";
+}
+.ec-tipping-hand-woman-tone-2:before {
+  content: "💁🏼";
+}
+.ec-tipping-hand-woman-tone-3:before {
+  content: "💁🏽";
+}
+.ec-tipping-hand-woman-tone-4:before {
+  content: "💁🏾";
+}
+.ec-tipping-hand-woman-tone-5:before {
+  content: "💁🏿";
+}
+.ec-tipping-hand-man:before {
+  content: "💁‍♂️";
+}
+.ec-tipping-hand-man-tone-1:before {
+  content: "💁🏻‍♂️";
+}
+.ec-tipping-hand-man-tone-2:before {
+  content: "💁🏼‍♂️";
+}
+.ec-tipping-hand-man-tone-3:before {
+  content: "💁🏽‍♂️";
+}
+.ec-tipping-hand-man-tone-4:before {
+  content: "💁🏾‍♂️";
+}
+.ec-tipping-hand-man-tone-5:before {
+  content: "💁🏿‍♂️";
 }
 .ec-no-good-woman:before {
   content: "🙅";
 }
+.ec-no-good-woman-tone-1:before {
+  content: "🙅🏻";
+}
+.ec-no-good-woman-tone-2:before {
+  content: "🙅🏼";
+}
+.ec-no-good-woman-tone-3:before {
+  content: "🙅🏽";
+}
+.ec-no-good-woman-tone-4:before {
+  content: "🙅🏾";
+}
+.ec-no-good-woman-tone-5:before {
+  content: "🙅🏿";
+}
+.ec-no-good-man:before {
+  content: "🙅‍♂️";
+}
+.ec-no-good-man-tone-1:before {
+  content: "🙅🏻‍♂️";
+}
+.ec-no-good-man-tone-2:before {
+  content: "🙅🏼‍♂️";
+}
+.ec-no-good-man-tone-3:before {
+  content: "🙅🏽‍♂️";
+}
+.ec-no-good-man-tone-4:before {
+  content: "🙅🏾‍♂️";
+}
+.ec-no-good-man-tone-5:before {
+  content: "🙅🏿‍♂️";
+}
 .ec-ok-woman:before {
   content: "🙆";
+}
+.ec-ok-woman-tone-1:before {
+  content: "🙆🏻";
+}
+.ec-ok-woman-tone-2:before {
+  content: "🙆🏼";
+}
+.ec-ok-woman-tone-3:before {
+  content: "🙆🏽";
+}
+.ec-ok-woman-tone-4:before {
+  content: "🙆🏾";
+}
+.ec-ok-woman-tone-5:before {
+  content: "🙆🏿";
+}
+.ec-ok-man:before {
+  content: "🙆‍♂️";
+}
+.ec-ok-man-tone-1:before {
+  content: "🙆🏻‍♂️";
+}
+.ec-ok-man-tone-2:before {
+  content: "🙆🏼‍♂️";
+}
+.ec-ok-man-tone-3:before {
+  content: "🙆🏽‍♂️";
+}
+.ec-ok-man-tone-4:before {
+  content: "🙆🏾‍♂️";
+}
+.ec-ok-man-tone-5:before {
+  content: "🙆🏿‍♂️";
 }
 .ec-raising-hand-woman:before {
   content: "🙋";
 }
+.ec-raising-hand-woman-tone-1:before {
+  content: "🙋🏻";
+}
+.ec-raising-hand-woman-tone-2:before {
+  content: "🙋🏼";
+}
+.ec-raising-hand-woman-tone-3:before {
+  content: "🙋🏽";
+}
+.ec-raising-hand-woman-tone-4:before {
+  content: "🙋🏾";
+}
+.ec-raising-hand-woman-tone-5:before {
+  content: "🙋🏿";
+}
+.ec-raising-hand-man:before {
+  content: "🙋‍♂️";
+}
+.ec-raising-hand-man-tone-1:before {
+  content: "🙋🏻‍♂️";
+}
+.ec-raising-hand-man-tone-2:before {
+  content: "🙋🏼‍♂️";
+}
+.ec-raising-hand-man-tone-3:before {
+  content: "🙋🏽‍♂️";
+}
+.ec-raising-hand-man-tone-4:before {
+  content: "🙋🏾‍♂️";
+}
+.ec-raising-hand-man-tone-5:before {
+  content: "🙋🏿‍♂️";
+}
 .ec-pouting-woman:before {
   content: "🙎";
+}
+.ec-pouting-woman-tone-1:before {
+  content: "🙎🏻";
+}
+.ec-pouting-woman-tone-2:before {
+  content: "🙎🏼";
+}
+.ec-pouting-woman-tone-3:before {
+  content: "🙎🏽";
+}
+.ec-pouting-woman-tone-4:before {
+  content: "🙎🏾";
+}
+.ec-pouting-woman-tone-5:before {
+  content: "🙎🏿";
+}
+.ec-pouting-man:before {
+  content: "🙎‍♂️";
+}
+.ec-pouting-man-tone-1:before {
+  content: "🙎🏻‍♂️";
+}
+.ec-pouting-man-tone-2:before {
+  content: "🙎🏼‍♂️";
+}
+.ec-pouting-man-tone-3:before {
+  content: "🙎🏽‍♂️";
+}
+.ec-pouting-man-tone-4:before {
+  content: "🙎🏾‍♂️";
+}
+.ec-pouting-man-tone-5:before {
+  content: "🙎🏿‍♂️";
 }
 .ec-frowning-woman:before {
   content: "🙍";
 }
+.ec-frowning-woman-tone-1:before {
+  content: "🙍🏻";
+}
+.ec-frowning-woman-tone-2:before {
+  content: "🙍🏼";
+}
+.ec-frowning-woman-tone-3:before {
+  content: "🙍🏽";
+}
+.ec-frowning-woman-tone-4:before {
+  content: "🙍🏾";
+}
+.ec-frowning-woman-tone-5:before {
+  content: "🙍🏿";
+}
+.ec-frowning-man:before {
+  content: "🙍‍♂️";
+}
+.ec-frowning-man-tone-1:before {
+  content: "🙍🏻‍♂️";
+}
+.ec-frowning-man-tone-2:before {
+  content: "🙍🏼‍♂️";
+}
+.ec-frowning-man-tone-3:before {
+  content: "🙍🏽‍♂️";
+}
+.ec-frowning-man-tone-4:before {
+  content: "🙍🏾‍♂️";
+}
+.ec-frowning-man-tone-5:before {
+  content: "🙍🏿‍♂️";
+}
 .ec-haircut-woman:before {
   content: "💇";
+}
+.ec-haircut-woman-tone-1:before {
+  content: "💇🏻";
+}
+.ec-haircut-woman-tone-2:before {
+  content: "💇🏼";
+}
+.ec-haircut-woman-tone-3:before {
+  content: "💇🏽";
+}
+.ec-haircut-woman-tone-4:before {
+  content: "💇🏾";
+}
+.ec-haircut-woman-tone-5:before {
+  content: "💇🏿";
+}
+.ec-haircut-man:before {
+  content: "💇‍♂️";
+}
+.ec-haircut-man-tone-1:before {
+  content: "💇🏻‍♂️";
+}
+.ec-haircut-man-tone-2:before {
+  content: "💇🏼‍♂️";
+}
+.ec-haircut-man-tone-3:before {
+  content: "💇🏽‍♂️";
+}
+.ec-haircut-man-tone-4:before {
+  content: "💇🏾‍♂️";
+}
+.ec-haircut-man-tone-5:before {
+  content: "💇🏿‍♂️";
 }
 .ec-massage-woman:before {
   content: "💆";
 }
+.ec-massage-woman-tone-1:before {
+  content: "💆🏻";
+}
+.ec-massage-woman-tone-2:before {
+  content: "💆🏼";
+}
+.ec-massage-woman-tone-3:before {
+  content: "💆🏽";
+}
+.ec-massage-woman-tone-4:before {
+  content: "💆🏾";
+}
+.ec-massage-woman-tone-5:before {
+  content: "💆🏿";
+}
+.ec-massage-man:before {
+  content: "💆‍♂️";
+}
+.ec-massage-man-tone-1:before {
+  content: "💆🏻‍♂️";
+}
+.ec-massage-man-tone-2:before {
+  content: "💆🏼‍♂️";
+}
+.ec-massage-man-tone-3:before {
+  content: "💆🏽‍♂️";
+}
+.ec-massage-man-tone-4:before {
+  content: "💆🏾‍♂️";
+}
+.ec-massage-man-tone-5:before {
+  content: "💆🏿‍♂️";
+}
+.ec-woman-in-steamy-room:before {
+  content: "🧖‍♀️";
+}
+.ec-woman-in-steamy-room-tone-1:before {
+  content: "🧖🏻‍♀️";
+}
+.ec-woman-in-steamy-room-tone-2:before {
+  content: "🧖🏼‍♀️";
+}
+.ec-woman-in-steamy-room-tone-3:before {
+  content: "🧖🏽‍♀️";
+}
+.ec-woman-in-steamy-room-tone-4:before {
+  content: "🧖🏾‍♀️";
+}
+.ec-woman-in-steamy-room-tone-5:before {
+  content: "🧖🏿‍♀️";
+}
+.ec-man-in-steamy-room:before {
+  content: "🧖‍♂️";
+}
+.ec-man-in-steamy-room-tone-1:before {
+  content: "🧖🏻‍♂️";
+}
+.ec-man-in-steamy-room-tone-2:before {
+  content: "🧖🏼‍♂️";
+}
+.ec-man-in-steamy-room-tone-3:before {
+  content: "🧖🏽‍♂️";
+}
+.ec-man-in-steamy-room-tone-4:before {
+  content: "🧖🏾‍♂️";
+}
+.ec-man-in-steamy-room-tone-5:before {
+  content: "🧖🏿‍♂️";
+}
 .ec-couple-with-heart-woman-man:before {
   content: "💑";
+}
+.ec-couple-with-heart-woman-woman:before {
+  content: "👩‍❤️‍👩";
+}
+.ec-couple-with-heart-man-man:before {
+  content: "👨‍❤️‍👨";
 }
 .ec-couplekiss-man-woman:before {
   content: "💏";
 }
+.ec-couplekiss-woman-woman:before {
+  content: "👩‍❤️‍💋‍👩";
+}
+.ec-couplekiss-man-man:before {
+  content: "👨‍❤️‍💋‍👨";
+}
 .ec-family-man-woman-boy:before {
   content: "👪";
+}
+.ec-family-man-woman-girl:before {
+  content: "👨‍👩‍👧";
+}
+.ec-family-man-woman-girl-boy:before {
+  content: "👨‍👩‍👧‍👦";
+}
+.ec-family-man-woman-boy-boy:before {
+  content: "👨‍👩‍👦‍👦";
+}
+.ec-family-man-woman-girl-girl:before {
+  content: "👨‍👩‍👧‍👧";
+}
+.ec-family-woman-woman-boy:before {
+  content: "👩‍👩‍👦";
+}
+.ec-family-woman-woman-girl:before {
+  content: "👩‍👩‍👧";
+}
+.ec-family-woman-woman-girl-boy:before {
+  content: "👩‍👩‍👧‍👦";
+}
+.ec-family-woman-woman-boy-boy:before {
+  content: "👩‍👩‍👦‍👦";
+}
+.ec-family-woman-woman-girl-girl:before {
+  content: "👩‍👩‍👧‍👧";
+}
+.ec-family-man-man-boy:before {
+  content: "👨‍👨‍👦";
+}
+.ec-family-man-man-girl:before {
+  content: "👨‍👨‍👧";
+}
+.ec-family-man-man-girl-boy:before {
+  content: "👨‍👨‍👧‍👦";
+}
+.ec-family-man-man-boy-boy:before {
+  content: "👨‍👨‍👦‍👦";
+}
+.ec-family-man-man-girl-girl:before {
+  content: "👨‍👨‍👧‍👧";
+}
+.ec-family-woman-boy:before {
+  content: "👩‍👦";
+}
+.ec-family-woman-girl:before {
+  content: "👩‍👧";
+}
+.ec-family-woman-girl-boy:before {
+  content: "👩‍👧‍👦";
+}
+.ec-family-woman-boy-boy:before {
+  content: "👩‍👦‍👦";
+}
+.ec-family-woman-girl-girl:before {
+  content: "👩‍👧‍👧";
+}
+.ec-family-man-boy:before {
+  content: "👨‍👦";
+}
+.ec-family-man-girl:before {
+  content: "👨‍👧";
+}
+.ec-family-man-girl-boy:before {
+  content: "👨‍👧‍👦";
+}
+.ec-family-man-boy-boy:before {
+  content: "👨‍👦‍👦";
+}
+.ec-family-man-girl-girl:before {
+  content: "👨‍👧‍👧";
+}
+.ec-yarn:before {
+  content: "🧶";
+}
+.ec-thread:before {
+  content: "🧵";
+}
+.ec-coat:before {
+  content: "🧥";
+}
+.ec-labcoat:before {
+  content: "🥼";
 }
 .ec-womans-clothes:before {
   content: "👚";
@@ -569,6 +3155,9 @@
 .ec-footprints:before {
   content: "👣";
 }
+.ec-flat-shoe:before {
+  content: "🥿";
+}
 .ec-high-heel:before {
   content: "👠";
 }
@@ -584,14 +3173,29 @@
 .ec-athletic-shoe:before {
   content: "👟";
 }
+.ec-hiking-boot:before {
+  content: "🥾";
+}
+.ec-socks:before {
+  content: "🧦";
+}
+.ec-gloves:before {
+  content: "🧤";
+}
+.ec-scarf:before {
+  content: "🧣";
+}
 .ec-womans-hat:before {
   content: "👒";
 }
 .ec-tophat:before {
   content: "🎩";
 }
+.ec-billed-hat:before {
+  content: "🧢";
+}
 .ec-rescue-worker-helmet:before {
-  content: "⛑";
+  content: "⛑️";
 }
 .ec-mortar-board:before {
   content: "🎓";
@@ -601,6 +3205,9 @@
 }
 .ec-school-satchel:before {
   content: "🎒";
+}
+.ec-luggage:before {
+  content: "🧳";
 }
 .ec-pouch:before {
   content: "👝";
@@ -618,7 +3225,10 @@
   content: "👓";
 }
 .ec-dark-sunglasses:before {
-  content: "🕶";
+  content: "🕶️";
+}
+.ec-goggles:before {
+  content: "🥽";
 }
 .ec-ring:before {
   content: "💍";
@@ -758,8 +3368,11 @@
 .ec-ant:before {
   content: "🐜";
 }
+.ec-grasshopper:before {
+  content: "🦗";
+}
 .ec-spider:before {
-  content: "🕷";
+  content: "🕷️";
 }
 .ec-scorpion:before {
   content: "🦂";
@@ -772,6 +3385,12 @@
 }
 .ec-lizard:before {
   content: "🦎";
+}
+.ec-t-rex:before {
+  content: "🦖";
+}
+.ec-sauropod:before {
+  content: "🦕";
 }
 .ec-turtle:before {
   content: "🐢";
@@ -803,6 +3422,9 @@
 .ec-leopard:before {
   content: "🐆";
 }
+.ec-zebra:before {
+  content: "🦓";
+}
 .ec-tiger2:before {
   content: "🐅";
 }
@@ -823,6 +3445,9 @@
 }
 .ec-camel:before {
   content: "🐫";
+}
+.ec-giraffe:before {
+  content: "🦒";
 }
 .ec-elephant:before {
   content: "🐘";
@@ -858,7 +3483,7 @@
   content: "🦃";
 }
 .ec-dove:before {
-  content: "🕊";
+  content: "🕊️";
 }
 .ec-dog2:before {
   content: "🐕";
@@ -873,7 +3498,40 @@
   content: "🐇";
 }
 .ec-chipmunk:before {
-  content: "🐿";
+  content: "🐿️";
+}
+.ec-hedgehog:before {
+  content: "🦔";
+}
+.ec-raccoon:before {
+  content: "🦝";
+}
+.ec-llama:before {
+  content: "🦙";
+}
+.ec-hippopotamus:before {
+  content: "🦛";
+}
+.ec-kangaroo:before {
+  content: "🦘";
+}
+.ec-badger:before {
+  content: "🦡";
+}
+.ec-swan:before {
+  content: "🦢";
+}
+.ec-peacock:before {
+  content: "🦚";
+}
+.ec-parrot:before {
+  content: "🦜";
+}
+.ec-lobster:before {
+  content: "🦞";
+}
+.ec-mosquito:before {
+  content: "🦟";
 }
 .ec-paw-prints:before {
   content: "🐾";
@@ -906,7 +3564,7 @@
   content: "🌿";
 }
 .ec-shamrock:before {
-  content: "☘";
+  content: "☘️";
 }
 .ec-four-leaf-clover:before {
   content: "🍀";
@@ -966,7 +3624,7 @@
   content: "🐚";
 }
 .ec-spider-web:before {
-  content: "🕸";
+  content: "🕸️";
 }
 .ec-earth-americas:before {
   content: "🌎";
@@ -1032,28 +3690,34 @@
   content: "✨";
 }
 .ec-comet:before {
-  content: "☄";
+  content: "☄️";
+}
+.ec-sunny:before {
+  content: "☀️";
 }
 .ec-sun-behind-small-cloud:before {
-  content: "🌤";
+  content: "🌤️";
 }
 .ec-partly-sunny:before {
   content: "⛅";
 }
 .ec-sun-behind-large-cloud:before {
-  content: "🌥";
+  content: "🌥️";
 }
 .ec-sun-behind-rain-cloud:before {
-  content: "🌦";
+  content: "🌦️";
+}
+.ec-cloud:before {
+  content: "☁️";
 }
 .ec-cloud-with-rain:before {
-  content: "🌧";
+  content: "🌧️";
 }
 .ec-cloud-with-lightning-and-rain:before {
-  content: "⛈";
+  content: "⛈️";
 }
 .ec-cloud-with-lightning:before {
-  content: "🌩";
+  content: "🌩️";
 }
 .ec-zap:before {
   content: "⚡";
@@ -1064,29 +3728,32 @@
 .ec-boom:before {
   content: "💥";
 }
+.ec-snowflake:before {
+  content: "❄️";
+}
 .ec-cloud-with-snow:before {
-  content: "🌨";
+  content: "🌨️";
 }
 .ec-snowman:before {
   content: "⛄";
 }
 .ec-snowman-with-snow:before {
-  content: "☃";
+  content: "☃️";
 }
 .ec-wind-face:before {
-  content: "🌬";
+  content: "🌬️";
 }
 .ec-dash:before {
   content: "💨";
 }
 .ec-tornado:before {
-  content: "🌪";
+  content: "🌪️";
 }
 .ec-fog:before {
-  content: "🌫";
+  content: "🌫️";
 }
 .ec-open-umbrella:before {
-  content: "☂";
+  content: "☂️";
 }
 .ec-umbrella:before {
   content: "☔";
@@ -1139,11 +3806,20 @@
 .ec-pineapple:before {
   content: "🍍";
 }
+.ec-coconut:before {
+  content: "🥥";
+}
 .ec-kiwi-fruit:before {
   content: "🥝";
 }
+.ec-mango:before {
+  content: "🥭";
+}
 .ec-avocado:before {
   content: "🥑";
+}
+.ec-broccoli:before {
+  content: "🥦";
 }
 .ec-tomato:before {
   content: "🍅";
@@ -1158,13 +3834,16 @@
   content: "🥕";
 }
 .ec-hot-pepper:before {
-  content: "🌶";
+  content: "🌶️";
 }
 .ec-potato:before {
   content: "🥔";
 }
 .ec-corn:before {
   content: "🌽";
+}
+.ec-leafy-greens:before {
+  content: "🥬";
 }
 .ec-sweet-potato:before {
   content: "🍠";
@@ -1184,6 +3863,12 @@
 .ec-baguette-bread:before {
   content: "🥖";
 }
+.ec-bagel:before {
+  content: "🥯";
+}
+.ec-pretzel:before {
+  content: "🥨";
+}
 .ec-cheese:before {
   content: "🧀";
 }
@@ -1193,6 +3878,9 @@
 .ec-bacon:before {
   content: "🥓";
 }
+.ec-steak:before {
+  content: "🥩";
+}
 .ec-pancakes:before {
   content: "🥞";
 }
@@ -1201,6 +3889,9 @@
 }
 .ec-meat-on-bone:before {
   content: "🍖";
+}
+.ec-bone:before {
+  content: "🦴";
 }
 .ec-fried-shrimp:before {
   content: "🍤";
@@ -1222,6 +3913,12 @@
 }
 .ec-pizza:before {
   content: "🍕";
+}
+.ec-sandwich:before {
+  content: "🥪";
+}
+.ec-canned-food:before {
+  content: "🥫";
 }
 .ec-spaghetti:before {
   content: "🍝";
@@ -1246,6 +3943,9 @@
 }
 .ec-fish-cake:before {
   content: "🍥";
+}
+.ec-fortune-cookie:before {
+  content: "🥠";
 }
 .ec-sushi:before {
   content: "🍣";
@@ -1280,8 +3980,17 @@
 .ec-icecream:before {
   content: "🍦";
 }
+.ec-pie:before {
+  content: "🥧";
+}
 .ec-cake:before {
   content: "🍰";
+}
+.ec-cupcake:before {
+  content: "🧁";
+}
+.ec-moon-cake:before {
+  content: "🥮";
 }
 .ec-birthday:before {
   content: "🎂";
@@ -1300,6 +4009,9 @@
 }
 .ec-popcorn:before {
   content: "🍿";
+}
+.ec-dumpling:before {
+  content: "🥟";
 }
 .ec-doughnut:before {
   content: "🍩";
@@ -1340,11 +4052,17 @@
 .ec-tea:before {
   content: "🍵";
 }
+.ec-cup-with-straw:before {
+  content: "🥤";
+}
 .ec-coffee:before {
   content: "☕";
 }
 .ec-baby-bottle:before {
   content: "🍼";
+}
+.ec-salt:before {
+  content: "🧂";
 }
 .ec-spoon:before {
   content: "🥄";
@@ -1353,7 +4071,16 @@
   content: "🍴";
 }
 .ec-plate-with-cutlery:before {
-  content: "🍽";
+  content: "🍽️";
+}
+.ec-bowl-with-spoon:before {
+  content: "🥣";
+}
+.ec-takeout-box:before {
+  content: "🥡";
+}
+.ec-chopsticks:before {
+  content: "🥢";
 }
 .ec-soccer:before {
   content: "⚽";
@@ -1367,6 +4094,9 @@
 .ec-baseball:before {
   content: "⚾";
 }
+.ec-softball:before {
+  content: "🥎";
+}
 .ec-tennis:before {
   content: "🎾";
 }
@@ -1376,14 +4106,35 @@
 .ec-rugby-football:before {
   content: "🏉";
 }
+.ec-flying-disc:before {
+  content: "🥏";
+}
 .ec-8ball:before {
   content: "🎱";
 }
 .ec-golf:before {
   content: "⛳";
 }
+.ec-golfing-woman:before {
+  content: "🏌️‍♀️";
+}
 .ec-golfing-man:before {
-  content: "🏌";
+  content: "🏌️";
+}
+.ec-golfing-man-tone-1:before {
+  content: "🏌🏻";
+}
+.ec-golfing-man-tone-2:before {
+  content: "🏌🏼";
+}
+.ec-golfing-man-tone-3:before {
+  content: "🏌🏽";
+}
+.ec-golfing-man-tone-4:before {
+  content: "🏌🏾";
+}
+.ec-golfing-man-tone-5:before {
+  content: "🏌🏿";
 }
 .ec-ping-pong:before {
   content: "🏓";
@@ -1400,6 +4151,9 @@
 .ec-field-hockey:before {
   content: "🏑";
 }
+.ec-lacrosse:before {
+  content: "🥍";
+}
 .ec-cricket:before {
   content: "🏏";
 }
@@ -1407,16 +4161,118 @@
   content: "🎿";
 }
 .ec-skier:before {
-  content: "⛷";
+  content: "⛷️";
 }
 .ec-snowboarder:before {
   content: "🏂";
 }
+.ec-snowboarder-tone-1:before {
+  content: "🏂🏻";
+}
+.ec-snowboarder-tone-2:before {
+  content: "🏂🏼";
+}
+.ec-snowboarder-tone-3:before {
+  content: "🏂🏽";
+}
+.ec-snowboarder-tone-4:before {
+  content: "🏂🏾";
+}
+.ec-snowboarder-tone-5:before {
+  content: "🏂🏿";
+}
 .ec-person-fencing:before {
   content: "🤺";
 }
+.ec-women-wrestling:before {
+  content: "🤼‍♀️";
+}
+.ec-men-wrestling:before {
+  content: "🤼‍♂️";
+}
+.ec-woman-cartwheeling:before {
+  content: "🤸‍♀️";
+}
+.ec-woman-cartwheeling-tone-1:before {
+  content: "🤸🏻‍♀️";
+}
+.ec-woman-cartwheeling-tone-2:before {
+  content: "🤸🏼‍♀️";
+}
+.ec-woman-cartwheeling-tone-3:before {
+  content: "🤸🏽‍♀️";
+}
+.ec-woman-cartwheeling-tone-4:before {
+  content: "🤸🏾‍♀️";
+}
+.ec-woman-cartwheeling-tone-5:before {
+  content: "🤸🏿‍♀️";
+}
+.ec-man-cartwheeling:before {
+  content: "🤸‍♂️";
+}
+.ec-man-cartwheeling-tone-1:before {
+  content: "🤸🏻‍♂️";
+}
+.ec-man-cartwheeling-tone-2:before {
+  content: "🤸🏼‍♂️";
+}
+.ec-man-cartwheeling-tone-3:before {
+  content: "🤸🏽‍♂️";
+}
+.ec-man-cartwheeling-tone-4:before {
+  content: "🤸🏾‍♂️";
+}
+.ec-man-cartwheeling-tone-5:before {
+  content: "🤸🏿‍♂️";
+}
+.ec-woman-playing-handball:before {
+  content: "🤾‍♀️";
+}
+.ec-woman-playing-handball-tone-1:before {
+  content: "🤾🏻‍♀️";
+}
+.ec-woman-playing-handball-tone-2:before {
+  content: "🤾🏼‍♀️";
+}
+.ec-woman-playing-handball-tone-3:before {
+  content: "🤾🏽‍♀️";
+}
+.ec-woman-playing-handball-tone-4:before {
+  content: "🤾🏾‍♀️";
+}
+.ec-woman-playing-handball-tone-5:before {
+  content: "🤾🏿‍♀️";
+}
+.ec-man-playing-handball:before {
+  content: "🤾‍♂️";
+}
+.ec-man-playing-handball-tone-1:before {
+  content: "🤾🏻‍♂️";
+}
+.ec-man-playing-handball-tone-2:before {
+  content: "🤾🏼‍♂️";
+}
+.ec-man-playing-handball-tone-3:before {
+  content: "🤾🏽‍♂️";
+}
+.ec-man-playing-handball-tone-4:before {
+  content: "🤾🏾‍♂️";
+}
+.ec-man-playing-handball-tone-5:before {
+  content: "🤾🏿‍♂️";
+}
 .ec-ice-skate:before {
-  content: "⛸";
+  content: "⛸️";
+}
+.ec-curling-stone:before {
+  content: "🥌";
+}
+.ec-skateboard:before {
+  content: "🛹";
+}
+.ec-sled:before {
+  content: "🛷";
 }
 .ec-bow-and-arrow:before {
   content: "🏹";
@@ -1430,35 +4286,419 @@
 .ec-martial-arts-uniform:before {
   content: "🥋";
 }
+.ec-rowing-woman:before {
+  content: "🚣‍♀️";
+}
+.ec-rowing-woman-tone-1:before {
+  content: "🚣🏻‍♀️";
+}
+.ec-rowing-woman-tone-2:before {
+  content: "🚣🏼‍♀️";
+}
+.ec-rowing-woman-tone-3:before {
+  content: "🚣🏽‍♀️";
+}
+.ec-rowing-woman-tone-4:before {
+  content: "🚣🏾‍♀️";
+}
+.ec-rowing-woman-tone-5:before {
+  content: "🚣🏿‍♀️";
+}
 .ec-rowing-man:before {
   content: "🚣";
+}
+.ec-rowing-man-tone-1:before {
+  content: "🚣🏻";
+}
+.ec-rowing-man-tone-2:before {
+  content: "🚣🏼";
+}
+.ec-rowing-man-tone-3:before {
+  content: "🚣🏽";
+}
+.ec-rowing-man-tone-4:before {
+  content: "🚣🏾";
+}
+.ec-rowing-man-tone-5:before {
+  content: "🚣🏿";
+}
+.ec-climbing-woman:before {
+  content: "🧗‍♀️";
+}
+.ec-climbing-woman-tone-1:before {
+  content: "🧗🏻‍♀️";
+}
+.ec-climbing-woman-tone-2:before {
+  content: "🧗🏼‍♀️";
+}
+.ec-climbing-woman-tone-3:before {
+  content: "🧗🏽‍♀️";
+}
+.ec-climbing-woman-tone-4:before {
+  content: "🧗🏾‍♀️";
+}
+.ec-climbing-woman-tone-5:before {
+  content: "🧗🏿‍♀️";
+}
+.ec-climbing-man:before {
+  content: "🧗‍♂️";
+}
+.ec-climbing-man-tone-1:before {
+  content: "🧗🏻‍♂️";
+}
+.ec-climbing-man-tone-2:before {
+  content: "🧗🏼‍♂️";
+}
+.ec-climbing-man-tone-3:before {
+  content: "🧗🏽‍♂️";
+}
+.ec-climbing-man-tone-4:before {
+  content: "🧗🏾‍♂️";
+}
+.ec-climbing-man-tone-5:before {
+  content: "🧗🏿‍♂️";
+}
+.ec-swimming-woman:before {
+  content: "🏊‍♀️";
+}
+.ec-swimming-woman-tone-1:before {
+  content: "🏊🏻‍♀️";
+}
+.ec-swimming-woman-tone-2:before {
+  content: "🏊🏼‍♀️";
+}
+.ec-swimming-woman-tone-3:before {
+  content: "🏊🏽‍♀️";
+}
+.ec-swimming-woman-tone-4:before {
+  content: "🏊🏾‍♀️";
+}
+.ec-swimming-woman-tone-5:before {
+  content: "🏊🏿‍♀️";
 }
 .ec-swimming-man:before {
   content: "🏊";
 }
+.ec-swimming-man-tone-1:before {
+  content: "🏊🏻";
+}
+.ec-swimming-man-tone-2:before {
+  content: "🏊🏼";
+}
+.ec-swimming-man-tone-3:before {
+  content: "🏊🏽";
+}
+.ec-swimming-man-tone-4:before {
+  content: "🏊🏾";
+}
+.ec-swimming-man-tone-5:before {
+  content: "🏊🏿";
+}
+.ec-woman-playing-water-polo:before {
+  content: "🤽‍♀️";
+}
+.ec-woman-playing-water-polo-tone-1:before {
+  content: "🤽🏻‍♀️";
+}
+.ec-woman-playing-water-polo-tone-2:before {
+  content: "🤽🏼‍♀️";
+}
+.ec-woman-playing-water-polo-tone-3:before {
+  content: "🤽🏽‍♀️";
+}
+.ec-woman-playing-water-polo-tone-4:before {
+  content: "🤽🏾‍♀️";
+}
+.ec-woman-playing-water-polo-tone-5:before {
+  content: "🤽🏿‍♀️";
+}
+.ec-man-playing-water-polo:before {
+  content: "🤽‍♂️";
+}
+.ec-man-playing-water-polo-tone-1:before {
+  content: "🤽🏻‍♂️";
+}
+.ec-man-playing-water-polo-tone-2:before {
+  content: "🤽🏼‍♂️";
+}
+.ec-man-playing-water-polo-tone-3:before {
+  content: "🤽🏽‍♂️";
+}
+.ec-man-playing-water-polo-tone-4:before {
+  content: "🤽🏾‍♂️";
+}
+.ec-man-playing-water-polo-tone-5:before {
+  content: "🤽🏿‍♂️";
+}
+.ec-woman-in-lotus-position:before {
+  content: "🧘‍♀️";
+}
+.ec-woman-in-lotus-position-tone-1:before {
+  content: "🧘🏻‍♀️";
+}
+.ec-woman-in-lotus-position-tone-2:before {
+  content: "🧘🏼‍♀️";
+}
+.ec-woman-in-lotus-position-tone-3:before {
+  content: "🧘🏽‍♀️";
+}
+.ec-woman-in-lotus-position-tone-4:before {
+  content: "🧘🏾‍♀️";
+}
+.ec-woman-in-lotus-position-tone-5:before {
+  content: "🧘🏿‍♀️";
+}
+.ec-man-in-lotus-position:before {
+  content: "🧘‍♂️";
+}
+.ec-man-in-lotus-position-tone-1:before {
+  content: "🧘🏻‍♂️";
+}
+.ec-man-in-lotus-position-tone-2:before {
+  content: "🧘🏼‍♂️";
+}
+.ec-man-in-lotus-position-tone-3:before {
+  content: "🧘🏽‍♂️";
+}
+.ec-man-in-lotus-position-tone-4:before {
+  content: "🧘🏾‍♂️";
+}
+.ec-man-in-lotus-position-tone-5:before {
+  content: "🧘🏿‍♂️";
+}
+.ec-surfing-woman:before {
+  content: "🏄‍♀️";
+}
+.ec-surfing-woman-tone-1:before {
+  content: "🏄🏻‍♀️";
+}
+.ec-surfing-woman-tone-2:before {
+  content: "🏄🏼‍♀️";
+}
+.ec-surfing-woman-tone-3:before {
+  content: "🏄🏽‍♀️";
+}
+.ec-surfing-woman-tone-4:before {
+  content: "🏄🏾‍♀️";
+}
+.ec-surfing-woman-tone-5:before {
+  content: "🏄🏿‍♀️";
+}
 .ec-surfing-man:before {
   content: "🏄";
+}
+.ec-surfing-man-tone-1:before {
+  content: "🏄🏻";
+}
+.ec-surfing-man-tone-2:before {
+  content: "🏄🏼";
+}
+.ec-surfing-man-tone-3:before {
+  content: "🏄🏽";
+}
+.ec-surfing-man-tone-4:before {
+  content: "🏄🏾";
+}
+.ec-surfing-man-tone-5:before {
+  content: "🏄🏿";
 }
 .ec-bath:before {
   content: "🛀";
 }
+.ec-bath-tone-1:before {
+  content: "🛀🏻";
+}
+.ec-bath-tone-2:before {
+  content: "🛀🏼";
+}
+.ec-bath-tone-3:before {
+  content: "🛀🏽";
+}
+.ec-bath-tone-4:before {
+  content: "🛀🏾";
+}
+.ec-bath-tone-5:before {
+  content: "🛀🏿";
+}
+.ec-basketball-woman:before {
+  content: "⛹️‍♀️";
+}
+.ec-basketball-woman-tone-1:before {
+  content: "⛹🏻‍♀️";
+}
+.ec-basketball-woman-tone-2:before {
+  content: "⛹🏼‍♀️";
+}
+.ec-basketball-woman-tone-3:before {
+  content: "⛹🏽‍♀️";
+}
+.ec-basketball-woman-tone-4:before {
+  content: "⛹🏾‍♀️";
+}
+.ec-basketball-woman-tone-5:before {
+  content: "⛹🏿‍♀️";
+}
 .ec-basketball-man:before {
-  content: "⛹";
+  content: "⛹️";
+}
+.ec-basketball-man-tone-1:before {
+  content: "⛹🏻";
+}
+.ec-basketball-man-tone-2:before {
+  content: "⛹🏼";
+}
+.ec-basketball-man-tone-3:before {
+  content: "⛹🏽";
+}
+.ec-basketball-man-tone-4:before {
+  content: "⛹🏾";
+}
+.ec-basketball-man-tone-5:before {
+  content: "⛹🏿";
+}
+.ec-weight-lifting-woman:before {
+  content: "🏋️‍♀️";
+}
+.ec-weight-lifting-woman-tone-1:before {
+  content: "🏋🏻‍♀️";
+}
+.ec-weight-lifting-woman-tone-2:before {
+  content: "🏋🏼‍♀️";
+}
+.ec-weight-lifting-woman-tone-3:before {
+  content: "🏋🏽‍♀️";
+}
+.ec-weight-lifting-woman-tone-4:before {
+  content: "🏋🏾‍♀️";
+}
+.ec-weight-lifting-woman-tone-5:before {
+  content: "🏋🏿‍♀️";
 }
 .ec-weight-lifting-man:before {
-  content: "🏋";
+  content: "🏋️";
+}
+.ec-weight-lifting-man-tone-1:before {
+  content: "🏋🏻";
+}
+.ec-weight-lifting-man-tone-2:before {
+  content: "🏋🏼";
+}
+.ec-weight-lifting-man-tone-3:before {
+  content: "🏋🏽";
+}
+.ec-weight-lifting-man-tone-4:before {
+  content: "🏋🏾";
+}
+.ec-weight-lifting-man-tone-5:before {
+  content: "🏋🏿";
+}
+.ec-biking-woman:before {
+  content: "🚴‍♀️";
+}
+.ec-biking-woman-tone-1:before {
+  content: "🚴🏻‍♀️";
+}
+.ec-biking-woman-tone-2:before {
+  content: "🚴🏼‍♀️";
+}
+.ec-biking-woman-tone-3:before {
+  content: "🚴🏽‍♀️";
+}
+.ec-biking-woman-tone-4:before {
+  content: "🚴🏾‍♀️";
+}
+.ec-biking-woman-tone-5:before {
+  content: "🚴🏿‍♀️";
 }
 .ec-biking-man:before {
   content: "🚴";
 }
+.ec-biking-man-tone-1:before {
+  content: "🚴🏻";
+}
+.ec-biking-man-tone-2:before {
+  content: "🚴🏼";
+}
+.ec-biking-man-tone-3:before {
+  content: "🚴🏽";
+}
+.ec-biking-man-tone-4:before {
+  content: "🚴🏾";
+}
+.ec-biking-man-tone-5:before {
+  content: "🚴🏿";
+}
+.ec-mountain-biking-woman:before {
+  content: "🚵‍♀️";
+}
+.ec-mountain-biking-woman-tone-1:before {
+  content: "🚵🏻‍♀️";
+}
+.ec-mountain-biking-woman-tone-2:before {
+  content: "🚵🏼‍♀️";
+}
+.ec-mountain-biking-woman-tone-3:before {
+  content: "🚵🏽‍♀️";
+}
+.ec-mountain-biking-woman-tone-4:before {
+  content: "🚵🏾‍♀️";
+}
+.ec-mountain-biking-woman-tone-5:before {
+  content: "🚵🏿‍♀️";
+}
 .ec-mountain-biking-man:before {
   content: "🚵";
+}
+.ec-mountain-biking-man-tone-1:before {
+  content: "🚵🏻";
+}
+.ec-mountain-biking-man-tone-2:before {
+  content: "🚵🏼";
+}
+.ec-mountain-biking-man-tone-3:before {
+  content: "🚵🏽";
+}
+.ec-mountain-biking-man-tone-4:before {
+  content: "🚵🏾";
+}
+.ec-mountain-biking-man-tone-5:before {
+  content: "🚵🏿";
 }
 .ec-horse-racing:before {
   content: "🏇";
 }
+.ec-horse-racing-tone-1:before {
+  content: "🏇🏻";
+}
+.ec-horse-racing-tone-2:before {
+  content: "🏇🏼";
+}
+.ec-horse-racing-tone-3:before {
+  content: "🏇🏽";
+}
+.ec-horse-racing-tone-4:before {
+  content: "🏇🏾";
+}
+.ec-horse-racing-tone-5:before {
+  content: "🏇🏿";
+}
 .ec-business-suit-levitating:before {
-  content: "🕴";
+  content: "🕴️";
+}
+.ec-business-suit-levitating-tone-1:before {
+  content: "🕴🏻";
+}
+.ec-business-suit-levitating-tone-2:before {
+  content: "🕴🏼";
+}
+.ec-business-suit-levitating-tone-3:before {
+  content: "🕴🏽";
+}
+.ec-business-suit-levitating-tone-4:before {
+  content: "🕴🏾";
+}
+.ec-business-suit-levitating-tone-5:before {
+  content: "🕴🏿";
 }
 .ec-trophy:before {
   content: "🏆";
@@ -1470,7 +4710,7 @@
   content: "🏅";
 }
 .ec-medal-military:before {
-  content: "🎖";
+  content: "🎖️";
 }
 .ec-1st-place-medal:before {
   content: "🥇";
@@ -1482,16 +4722,16 @@
   content: "🥉";
 }
 .ec-reminder-ribbon:before {
-  content: "🎗";
+  content: "🎗️";
 }
 .ec-rosette:before {
-  content: "🏵";
+  content: "🏵️";
 }
 .ec-ticket:before {
   content: "🎫";
 }
 .ec-tickets:before {
-  content: "🎟";
+  content: "🎟️";
 }
 .ec-performing-arts:before {
   content: "🎭";
@@ -1501,6 +4741,42 @@
 }
 .ec-circus-tent:before {
   content: "🎪";
+}
+.ec-woman-juggling:before {
+  content: "🤹‍♀️";
+}
+.ec-woman-juggling-tone-1:before {
+  content: "🤹🏻‍♀️";
+}
+.ec-woman-juggling-tone-2:before {
+  content: "🤹🏼‍♀️";
+}
+.ec-woman-juggling-tone-3:before {
+  content: "🤹🏽‍♀️";
+}
+.ec-woman-juggling-tone-4:before {
+  content: "🤹🏾‍♀️";
+}
+.ec-woman-juggling-tone-5:before {
+  content: "🤹🏿‍♀️";
+}
+.ec-man-juggling:before {
+  content: "🤹‍♂️";
+}
+.ec-man-juggling-tone-1:before {
+  content: "🤹🏻‍♂️";
+}
+.ec-man-juggling-tone-2:before {
+  content: "🤹🏼‍♂️";
+}
+.ec-man-juggling-tone-3:before {
+  content: "🤹🏽‍♂️";
+}
+.ec-man-juggling-tone-4:before {
+  content: "🤹🏾‍♂️";
+}
+.ec-man-juggling-tone-5:before {
+  content: "🤹🏿‍♂️";
 }
 .ec-microphone:before {
   content: "🎤";
@@ -1544,8 +4820,14 @@
 .ec-game-die:before {
   content: "🎲";
 }
+.ec-chess-pawn:before {
+  content: "♟️";
+}
 .ec-slot-machine:before {
   content: "🎰";
+}
+.ec-jigsaw:before {
+  content: "🧩";
 }
 .ec-bowling:before {
   content: "🎳";
@@ -1566,7 +4848,7 @@
   content: "🚎";
 }
 .ec-racing-car:before {
-  content: "🏎";
+  content: "🏎️";
 }
 .ec-police-car:before {
   content: "🚓";
@@ -1593,7 +4875,7 @@
   content: "🛴";
 }
 .ec-motorcycle:before {
-  content: "🏍";
+  content: "🏍️";
 }
 .ec-bike:before {
   content: "🚲";
@@ -1661,11 +4943,17 @@
 .ec-station:before {
   content: "🚉";
 }
+.ec-flying-saucer:before {
+  content: "🛸";
+}
 .ec-helicopter:before {
   content: "🚁";
 }
 .ec-small-airplane:before {
-  content: "🛩";
+  content: "🛩️";
+}
+.ec-airplane:before {
+  content: "✈️";
 }
 .ec-flight-departure:before {
   content: "🛫";
@@ -1677,22 +4965,22 @@
   content: "⛵";
 }
 .ec-motor-boat:before {
-  content: "🛥";
+  content: "🛥️";
 }
 .ec-speedboat:before {
   content: "🚤";
 }
 .ec-ferry:before {
-  content: "⛴";
+  content: "⛴️";
 }
 .ec-passenger-ship:before {
-  content: "🛳";
+  content: "🛳️";
 }
 .ec-rocket:before {
   content: "🚀";
 }
 .ec-artificial-satellite:before {
-  content: "🛰";
+  content: "🛰️";
 }
 .ec-seat:before {
   content: "💺";
@@ -1718,7 +5006,7 @@
 .ec-traffic-light:before {
   content: "🚥";
 }
-.ec-checkered-flag:before {
+.ec-checkered-flag:before, .ec-flag-rally:before {
   content: "🏁";
 }
 .ec-ship:before {
@@ -1734,7 +5022,7 @@
   content: "🎠";
 }
 .ec-building-construction:before {
-  content: "🏗";
+  content: "🏗️";
 }
 .ec-foggy:before {
   content: "🌁";
@@ -1752,10 +5040,10 @@
   content: "🎑";
 }
 .ec-mountain:before {
-  content: "⛰";
+  content: "⛰️";
 }
 .ec-mountain-snow:before {
-  content: "🏔";
+  content: "🏔️";
 }
 .ec-mount-fuji:before {
   content: "🗻";
@@ -1767,19 +5055,19 @@
   content: "🗾";
 }
 .ec-camping:before {
-  content: "🏕";
+  content: "🏕️";
 }
 .ec-tent:before {
   content: "⛺";
 }
 .ec-national-park:before {
-  content: "🏞";
+  content: "🏞️";
 }
 .ec-motorway:before {
-  content: "🛣";
+  content: "🛣️";
 }
 .ec-railway-track:before {
-  content: "🛤";
+  content: "🛤️";
 }
 .ec-sunrise:before {
   content: "🌅";
@@ -1788,13 +5076,13 @@
   content: "🌄";
 }
 .ec-desert:before {
-  content: "🏜";
+  content: "🏜️";
 }
 .ec-beach-umbrella:before {
-  content: "🏖";
+  content: "🏖️";
 }
 .ec-desert-island:before {
-  content: "🏝";
+  content: "🏝️";
 }
 .ec-city-sunrise:before {
   content: "🌇";
@@ -1803,7 +5091,7 @@
   content: "🌆";
 }
 .ec-cityscape:before {
-  content: "🏙";
+  content: "🏙️";
 }
 .ec-night-with-stars:before {
   content: "🌃";
@@ -1827,7 +5115,7 @@
   content: "🌈";
 }
 .ec-houses:before {
-  content: "🏘";
+  content: "🏘️";
 }
 .ec-european-castle:before {
   content: "🏰";
@@ -1836,7 +5124,7 @@
   content: "🏯";
 }
 .ec-stadium:before {
-  content: "🏟";
+  content: "🏟️";
 }
 .ec-statue-of-liberty:before {
   content: "🗽";
@@ -1848,7 +5136,7 @@
   content: "🏡";
 }
 .ec-derelict-house:before {
-  content: "🏚";
+  content: "🏚️";
 }
 .ec-office:before {
   content: "🏢";
@@ -1884,7 +5172,7 @@
   content: "💒";
 }
 .ec-classical-building:before {
-  content: "🏛";
+  content: "🏛️";
 }
 .ec-church:before {
   content: "⛪";
@@ -1899,7 +5187,7 @@
   content: "🕋";
 }
 .ec-shinto-shrine:before {
-  content: "⛩";
+  content: "⛩️";
 }
 .ec-watch:before {
   content: "⌚";
@@ -1914,25 +5202,25 @@
   content: "💻";
 }
 .ec-keyboard:before {
-  content: "⌨";
+  content: "⌨️";
 }
 .ec-desktop-computer:before {
-  content: "🖥";
+  content: "🖥️";
 }
 .ec-printer:before {
-  content: "🖨";
+  content: "🖨️";
 }
 .ec-computer-mouse:before {
-  content: "🖱";
+  content: "🖱️";
 }
 .ec-trackball:before {
-  content: "🖲";
+  content: "🖲️";
 }
 .ec-joystick:before {
-  content: "🕹";
+  content: "🕹️";
 }
 .ec-clamp:before {
-  content: "🗜";
+  content: "🗜️";
 }
 .ec-minidisc:before {
   content: "💽";
@@ -1962,13 +5250,16 @@
   content: "🎥";
 }
 .ec-film-projector:before {
-  content: "📽";
+  content: "📽️";
 }
 .ec-film-strip:before {
-  content: "🎞";
+  content: "🎞️";
 }
 .ec-telephone-receiver:before {
   content: "📞";
+}
+.ec-phone:before {
+  content: "☎️";
 }
 .ec-pager:before {
   content: "📟";
@@ -1983,25 +5274,28 @@
   content: "📻";
 }
 .ec-studio-microphone:before {
-  content: "🎙";
+  content: "🎙️";
 }
 .ec-level-slider:before {
-  content: "🎚";
+  content: "🎚️";
 }
 .ec-control-knobs:before {
-  content: "🎛";
+  content: "🎛️";
+}
+.ec-compass:before {
+  content: "🧭";
 }
 .ec-stopwatch:before {
-  content: "⏱";
+  content: "⏱️";
 }
 .ec-timer-clock:before {
-  content: "⏲";
+  content: "⏲️";
 }
 .ec-alarm-clock:before {
   content: "⏰";
 }
 .ec-mantelpiece-clock:before {
-  content: "🕰";
+  content: "🕰️";
 }
 .ec-hourglass-flowing-sand:before {
   content: "⏳";
@@ -2025,13 +5319,16 @@
   content: "🔦";
 }
 .ec-candle:before {
-  content: "🕯";
+  content: "🕯️";
+}
+.ec-fire-extinguisher:before {
+  content: "🧯";
 }
 .ec-wastebasket:before {
-  content: "🗑";
+  content: "🗑️";
 }
 .ec-oil-drum:before {
-  content: "🛢";
+  content: "🛢️";
 }
 .ec-money-with-wings:before {
   content: "💸";
@@ -2058,7 +5355,10 @@
   content: "💎";
 }
 .ec-balance-scale:before {
-  content: "⚖";
+  content: "⚖️";
+}
+.ec-toolbox:before {
+  content: "🧰";
 }
 .ec-wrench:before {
   content: "🔧";
@@ -2067,22 +5367,28 @@
   content: "🔨";
 }
 .ec-hammer-and-pick:before {
-  content: "⚒";
+  content: "⚒️";
 }
 .ec-hammer-and-wrench:before {
-  content: "🛠";
+  content: "🛠️";
 }
 .ec-pick:before {
-  content: "⛏";
+  content: "⛏️";
 }
 .ec-nut-and-bolt:before {
   content: "🔩";
 }
 .ec-gear:before {
-  content: "⚙";
+  content: "⚙️";
+}
+.ec-brick:before {
+  content: "🧱";
 }
 .ec-chains:before {
-  content: "⛓";
+  content: "⛓️";
+}
+.ec-magnet:before {
+  content: "🧲";
 }
 .ec-gun:before {
   content: "🔫";
@@ -2090,29 +5396,32 @@
 .ec-bomb:before {
   content: "💣";
 }
+.ec-firecracker:before {
+  content: "🧨";
+}
 .ec-hocho:before {
   content: "🔪";
 }
 .ec-dagger:before {
-  content: "🗡";
+  content: "🗡️";
 }
 .ec-crossed-swords:before {
-  content: "⚔";
+  content: "⚔️";
 }
 .ec-shield:before {
-  content: "🛡";
+  content: "🛡️";
 }
 .ec-smoking:before {
   content: "🚬";
 }
 .ec-skull-and-crossbones:before {
-  content: "☠";
+  content: "☠️";
 }
 .ec-coffin:before {
-  content: "⚰";
+  content: "⚰️";
 }
 .ec-funeral-urn:before {
-  content: "⚱";
+  content: "⚱️";
 }
 .ec-amphora:before {
   content: "🏺";
@@ -2123,11 +5432,14 @@
 .ec-prayer-beads:before {
   content: "📿";
 }
+.ec-nazar-amulet:before {
+  content: "🧿";
+}
 .ec-barber:before {
   content: "💈";
 }
 .ec-alembic:before {
-  content: "⚗";
+  content: "⚗️";
 }
 .ec-telescope:before {
   content: "🔭";
@@ -2136,7 +5448,7 @@
   content: "🔬";
 }
 .ec-hole:before {
-  content: "🕳";
+  content: "🕳️";
 }
 .ec-pill:before {
   content: "💊";
@@ -2144,11 +5456,32 @@
 .ec-syringe:before {
   content: "💉";
 }
+.ec-dna:before {
+  content: "🧬";
+}
+.ec-microbe:before {
+  content: "🦠";
+}
+.ec-petri-dish:before {
+  content: "🧫";
+}
+.ec-test-tube:before {
+  content: "🧪";
+}
 .ec-thermometer:before {
-  content: "🌡";
+  content: "🌡️";
+}
+.ec-broom:before {
+  content: "🧹";
+}
+.ec-basket:before {
+  content: "🧺";
+}
+.ec-toilet-paper:before {
+  content: "🧻";
 }
 .ec-label:before {
-  content: "🏷";
+  content: "🏷️";
 }
 .ec-bookmark:before {
   content: "🔖";
@@ -2162,41 +5495,68 @@
 .ec-bathtub:before {
   content: "🛁";
 }
+.ec-soap:before {
+  content: "🧼";
+}
+.ec-sponge:before {
+  content: "🧽";
+}
+.ec-lotion-bottle:before {
+  content: "🧴";
+}
 .ec-key:before {
   content: "🔑";
 }
 .ec-old-key:before {
-  content: "🗝";
+  content: "🗝️";
 }
 .ec-couch-and-lamp:before {
-  content: "🛋";
+  content: "🛋️";
 }
 .ec-sleeping-bed:before {
   content: "🛌";
 }
+.ec-sleeping-bed-tone-1:before {
+  content: "🛌🏻";
+}
+.ec-sleeping-bed-tone-2:before {
+  content: "🛌🏼";
+}
+.ec-sleeping-bed-tone-3:before {
+  content: "🛌🏽";
+}
+.ec-sleeping-bed-tone-4:before {
+  content: "🛌🏾";
+}
+.ec-sleeping-bed-tone-5:before {
+  content: "🛌🏿";
+}
 .ec-bed:before {
-  content: "🛏";
+  content: "🛏️";
 }
 .ec-door:before {
   content: "🚪";
 }
 .ec-bellhop-bell:before {
-  content: "🛎";
+  content: "🛎️";
+}
+.ec-teddy-bear:before {
+  content: "🧸";
 }
 .ec-framed-picture:before {
-  content: "🖼";
+  content: "🖼️";
 }
 .ec-world-map:before {
-  content: "🗺";
+  content: "🗺️";
 }
 .ec-parasol-on-ground:before {
-  content: "⛱";
+  content: "⛱️";
 }
 .ec-moyai:before {
   content: "🗿";
 }
 .ec-shopping:before {
-  content: "🛍";
+  content: "🛍️";
 }
 .ec-shopping-cart:before {
   content: "🛒";
@@ -2230,6 +5590,12 @@
 }
 .ec-izakaya-lantern:before {
   content: "🏮";
+}
+.ec-red-envelope:before {
+  content: "🧧";
+}
+.ec-email:before {
+  content: "✉️";
 }
 .ec-envelope-with-arrow:before {
   content: "📩";
@@ -2279,6 +5645,9 @@
 .ec-bookmark-tabs:before {
   content: "📑";
 }
+.ec-receipt:before {
+  content: "🧾";
+}
 .ec-bar-chart:before {
   content: "📊";
 }
@@ -2298,25 +5667,25 @@
   content: "📆";
 }
 .ec-spiral-calendar:before {
-  content: "🗓";
+  content: "🗓️";
 }
 .ec-card-index:before {
   content: "📇";
 }
 .ec-card-file-box:before {
-  content: "🗃";
+  content: "🗃️";
 }
 .ec-ballot-box:before {
-  content: "🗳";
+  content: "🗳️";
 }
 .ec-file-cabinet:before {
-  content: "🗄";
+  content: "🗄️";
 }
 .ec-clipboard:before {
   content: "📋";
 }
 .ec-spiral-notepad:before {
-  content: "🗒";
+  content: "🗒️";
 }
 .ec-file-folder:before {
   content: "📁";
@@ -2325,10 +5694,10 @@
   content: "📂";
 }
 .ec-card-index-dividers:before {
-  content: "🗂";
+  content: "🗂️";
 }
 .ec-newspaper-roll:before {
-  content: "🗞";
+  content: "🗞️";
 }
 .ec-newspaper:before {
   content: "📰";
@@ -2360,6 +5729,9 @@
 .ec-open-book:before {
   content: "📖";
 }
+.ec-safety-pin:before {
+  content: "🧷";
+}
 .ec-link:before {
   content: "🔗";
 }
@@ -2367,7 +5739,10 @@
   content: "📎";
 }
 .ec-paperclips:before {
-  content: "🖇";
+  content: "🖇️";
+}
+.ec-scissors:before {
+  content: "✂️";
 }
 .ec-triangular-ruler:before {
   content: "📐";
@@ -2375,20 +5750,26 @@
 .ec-straight-ruler:before {
   content: "📏";
 }
+.ec-abacus:before {
+  content: "🧮";
+}
 .ec-pushpin:before {
   content: "📌";
 }
 .ec-round-pushpin:before {
   content: "📍";
 }
-.ec-triangular-flag-on-post:before {
+.ec-triangular-flag-on-post:before, .ec-flag-red:before {
   content: "🚩";
 }
-.ec-white-flag:before {
-  content: "🏳";
+.ec-white-flag:before, .ec-flag-white:before {
+  content: "🏳️";
 }
-.ec-black-flag:before {
+.ec-black-flag:before, .ec-flag-black:before {
   content: "🏴";
+}
+.ec-rainbow-flag:before {
+  content: "🏳️‍🌈";
 }
 .ec-closed-lock-with-key:before {
   content: "🔐";
@@ -2403,25 +5784,37 @@
   content: "🔏";
 }
 .ec-pen:before {
-  content: "🖊";
+  content: "🖊️";
 }
 .ec-fountain-pen:before {
-  content: "🖋";
+  content: "🖋️";
+}
+.ec-black-nib:before {
+  content: "✒️";
 }
 .ec-memo:before {
   content: "📝";
 }
+.ec-pencil2:before {
+  content: "✏️";
+}
 .ec-crayon:before {
-  content: "🖍";
+  content: "🖍️";
 }
 .ec-paintbrush:before {
-  content: "🖌";
+  content: "🖌️";
 }
 .ec-mag:before {
   content: "🔍";
 }
 .ec-mag-right:before {
   content: "🔎";
+}
+.ec-heart:before {
+  content: "❤️";
+}
+.ec-orange-heart:before {
+  content: "🧡";
 }
 .ec-yellow-heart:before {
   content: "💛";
@@ -2442,7 +5835,7 @@
   content: "💔";
 }
 .ec-heavy-heart-exclamation:before {
-  content: "❣";
+  content: "❣️";
 }
 .ec-two-hearts:before {
   content: "💕";
@@ -2469,22 +5862,22 @@
   content: "💟";
 }
 .ec-peace-symbol:before {
-  content: "☮";
+  content: "☮️";
 }
 .ec-latin-cross:before {
-  content: "✝";
+  content: "✝️";
 }
 .ec-star-and-crescent:before {
-  content: "☪";
+  content: "☪️";
 }
 .ec-om:before {
-  content: "🕉";
+  content: "🕉️";
 }
 .ec-wheel-of-dharma:before {
-  content: "☸";
+  content: "☸️";
 }
 .ec-star-of-david:before {
-  content: "✡";
+  content: "✡️";
 }
 .ec-six-pointed-star:before {
   content: "🔯";
@@ -2493,10 +5886,10 @@
   content: "🕎";
 }
 .ec-yin-yang:before {
-  content: "☯";
+  content: "☯️";
 }
 .ec-orthodox-cross:before {
-  content: "☦";
+  content: "☦️";
 }
 .ec-place-of-worship:before {
   content: "🛐";
@@ -2544,7 +5937,7 @@
   content: "🆔";
 }
 .ec-atom-symbol:before {
-  content: "⚛";
+  content: "⚛️";
 }
 .ec-u7a7a:before {
   content: "🈳";
@@ -2553,10 +5946,10 @@
   content: "🈹";
 }
 .ec-radioactive:before {
-  content: "☢";
+  content: "☢️";
 }
 .ec-biohazard:before {
-  content: "☣";
+  content: "☣️";
 }
 .ec-mobile-phone-off:before {
   content: "📴";
@@ -2576,6 +5969,12 @@
 .ec-u55b6:before {
   content: "🈺";
 }
+.ec-u6708:before {
+  content: "🈷️";
+}
+.ec-eight-pointed-black-star:before {
+  content: "✴️";
+}
 .ec-vs:before {
   content: "🆚";
 }
@@ -2588,6 +5987,12 @@
 .ec-ideograph-advantage:before {
   content: "🉐";
 }
+.ec-secret:before {
+  content: "㊙️";
+}
+.ec-congratulations:before {
+  content: "㊗️";
+}
 .ec-u5408:before {
   content: "🈴";
 }
@@ -2597,11 +6002,20 @@
 .ec-u7981:before {
   content: "🈲";
 }
+.ec-a:before {
+  content: "🅰️";
+}
+.ec-b:before {
+  content: "🅱️";
+}
 .ec-ab:before {
   content: "🆎";
 }
 .ec-cl:before {
   content: "🆑";
+}
+.ec-o2:before {
+  content: "🅾️";
 }
 .ec-sos:before {
   content: "🆘";
@@ -2626,6 +6040,9 @@
 }
 .ec-anger:before {
   content: "💢";
+}
+.ec-hotsprings:before {
+  content: "♨️";
 }
 .ec-no-pedestrians:before {
   content: "🚷";
@@ -2657,6 +6074,12 @@
 .ec-grey-question:before {
   content: "❔";
 }
+.ec-bangbang:before {
+  content: "‼️";
+}
+.ec-interrobang:before {
+  content: "⁉️";
+}
 .ec-low-brightness:before {
   content: "🔅";
 }
@@ -2667,7 +6090,13 @@
   content: "🔱";
 }
 .ec-fleur-de-lis:before {
-  content: "⚜";
+  content: "⚜️";
+}
+.ec-part-alternation-mark:before {
+  content: "〽️";
+}
+.ec-warning:before {
+  content: "⚠️";
 }
 .ec-children-crossing:before {
   content: "🚸";
@@ -2675,11 +6104,20 @@
 .ec-beginner:before {
   content: "🔰";
 }
+.ec-recycle:before {
+  content: "♻️";
+}
 .ec-u6307:before {
   content: "🈯";
 }
 .ec-chart:before {
   content: "💹";
+}
+.ec-sparkle:before {
+  content: "❇️";
+}
+.ec-eight-spoked-asterisk:before {
+  content: "✳️";
 }
 .ec-negative-squared-cross-mark:before {
   content: "❎";
@@ -2699,8 +6137,14 @@
 .ec-globe-with-meridians:before {
   content: "🌐";
 }
+.ec-m:before {
+  content: "Ⓜ️";
+}
 .ec-atm:before {
   content: "🏧";
+}
+.ec-sa:before {
+  content: "🈂️";
 }
 .ec-passport-control:before {
   content: "🛂";
@@ -2722,6 +6166,9 @@
 }
 .ec-wc:before {
   content: "🚾";
+}
+.ec-parking:before {
+  content: "🅿️";
 }
 .ec-potable-water:before {
   content: "🚰";
@@ -2768,26 +6215,65 @@
 .ec-free:before {
   content: "🆓";
 }
+.ec-zero:before {
+  content: "0️⃣";
+}
+.ec-one:before {
+  content: "1️⃣";
+}
+.ec-two:before {
+  content: "2️⃣";
+}
+.ec-three:before {
+  content: "3️⃣";
+}
+.ec-four:before {
+  content: "4️⃣";
+}
+.ec-five:before {
+  content: "5️⃣";
+}
+.ec-six:before {
+  content: "6️⃣";
+}
+.ec-seven:before {
+  content: "7️⃣";
+}
+.ec-eight:before {
+  content: "8️⃣";
+}
+.ec-nine:before {
+  content: "9️⃣";
+}
 .ec-keycap-ten:before {
   content: "🔟";
 }
+.ec-asterisk:before {
+  content: "*⃣";
+}
+.ec-eject-button:before {
+  content: "⏏️";
+}
+.ec-arrow-forward:before {
+  content: "▶️";
+}
 .ec-pause-button:before {
-  content: "⏸";
+  content: "⏸️";
 }
 .ec-next-track-button:before {
-  content: "⏭";
+  content: "⏭️";
 }
 .ec-stop-button:before {
-  content: "⏹";
+  content: "⏹️";
 }
 .ec-record-button:before {
-  content: "⏺";
+  content: "⏺️";
 }
 .ec-play-or-pause-button:before {
-  content: "⏯";
+  content: "⏯️";
 }
 .ec-previous-track-button:before {
-  content: "⏮";
+  content: "⏮️";
 }
 .ec-fast-forward:before {
   content: "⏩";
@@ -2804,6 +6290,9 @@
 .ec-repeat-one:before {
   content: "🔂";
 }
+.ec-arrow-backward:before {
+  content: "◀️";
+}
 .ec-arrow-up-small:before {
   content: "🔼";
 }
@@ -2816,8 +6305,56 @@
 .ec-arrow-double-down:before {
   content: "⏬";
 }
+.ec-arrow-right:before {
+  content: "➡️";
+}
+.ec-arrow-left:before {
+  content: "⬅️";
+}
+.ec-arrow-up:before {
+  content: "⬆️";
+}
+.ec-arrow-down:before {
+  content: "⬇️";
+}
+.ec-arrow-upper-right:before {
+  content: "↗️";
+}
+.ec-arrow-lower-right:before {
+  content: "↘️";
+}
+.ec-arrow-lower-left:before {
+  content: "↙️";
+}
+.ec-arrow-upper-left:before {
+  content: "↖️";
+}
+.ec-arrow-up-down:before {
+  content: "↕️";
+}
+.ec-left-right-arrow:before {
+  content: "↔️";
+}
 .ec-arrows-counterclockwise:before {
   content: "🔄";
+}
+.ec-arrow-right-hook:before {
+  content: "↪️";
+}
+.ec-leftwards-arrow-with-hook:before {
+  content: "↩️";
+}
+.ec-arrow-heading-up:before {
+  content: "⤴️";
+}
+.ec-arrow-heading-down:before {
+  content: "⤵️";
+}
+.ec-hash:before {
+  content: "#️⃣";
+}
+.ec-information-source:before {
+  content: "ℹ️";
 }
 .ec-abc:before {
   content: "🔤";
@@ -2837,8 +6374,14 @@
 .ec-notes:before {
   content: "🎶";
 }
+.ec-wavy-dash:before {
+  content: "〰️";
+}
 .ec-curly-loop:before {
   content: "➰";
+}
+.ec-heavy-check-mark:before {
+  content: "✔️";
 }
 .ec-arrows-clockwise:before {
   content: "🔃";
@@ -2852,11 +6395,26 @@
 .ec-heavy-division-sign:before {
   content: "➗";
 }
+.ec-heavy-multiplication-x:before {
+  content: "✖️";
+}
+.ec-infinity:before {
+  content: "♾️";
+}
 .ec-heavy-dollar-sign:before {
   content: "💲";
 }
 .ec-currency-exchange:before {
   content: "💱";
+}
+.ec-copyright:before {
+  content: "©️";
+}
+.ec-registered:before {
+  content: "®️";
+}
+.ec-tm:before {
+  content: "™️";
 }
 .ec-end:before {
   content: "🔚";
@@ -2872,6 +6430,9 @@
 }
 .ec-soon:before {
   content: "🔜";
+}
+.ec-ballot-box-with-check:before {
+  content: "☑️";
 }
 .ec-radio-button:before {
   content: "🔘";
@@ -2903,6 +6464,12 @@
 .ec-small-red-triangle:before {
   content: "🔺";
 }
+.ec-black-small-square:before {
+  content: "▪️";
+}
+.ec-white-small-square:before {
+  content: "▫️";
+}
 .ec-black-large-square:before {
   content: "⬛";
 }
@@ -2911,6 +6478,12 @@
 }
 .ec-small-red-triangle-down:before {
   content: "🔻";
+}
+.ec-black-medium-square:before {
+  content: "◼️";
+}
+.ec-white-medium-square:before {
+  content: "◻️";
 }
 .ec-black-medium-small-square:before {
   content: "◾";
@@ -2954,6 +6527,18 @@
 .ec-mahjong:before {
   content: "🀄";
 }
+.ec-spades:before {
+  content: "♠️";
+}
+.ec-clubs:before {
+  content: "♣️";
+}
+.ec-hearts:before {
+  content: "♥️";
+}
+.ec-diamonds:before {
+  content: "♦️";
+}
 .ec-flower-playing-cards:before {
   content: "🎴";
 }
@@ -2961,13 +6546,13 @@
   content: "💭";
 }
 .ec-right-anger-bubble:before {
-  content: "🗯";
+  content: "🗯️";
 }
 .ec-speech-balloon:before {
   content: "💬";
 }
 .ec-left-speech-bubble:before {
-  content: "🗨";
+  content: "🗨️";
 }
 .ec-clock1:before {
   content: "🕐";
@@ -3041,15 +6626,759 @@
 .ec-clock1230:before {
   content: "🕧";
 }
-.ec-flag-white:before {
-  content: "🏳️";
+.ec-afghanistan:before {
+  content: "🇦🇫";
 }
-.ec-flag-black:before {
-  content: "🏴";
+.ec-aland-islands:before {
+  content: "🇦🇽";
 }
-.ec-flag-rally:before {
-  content: "🏁";
+.ec-albania:before {
+  content: "🇦🇱";
 }
-.ec-flag-red:before {
-  content: "🚩";
+.ec-algeria:before {
+  content: "🇩🇿";
+}
+.ec-american-samoa:before {
+  content: "🇦🇸";
+}
+.ec-andorra:before {
+  content: "🇦🇩";
+}
+.ec-angola:before {
+  content: "🇦🇴";
+}
+.ec-anguilla:before {
+  content: "🇦🇮";
+}
+.ec-antarctica:before {
+  content: "🇦🇶";
+}
+.ec-antigua-barbuda:before {
+  content: "🇦🇬";
+}
+.ec-argentina:before {
+  content: "🇦🇷";
+}
+.ec-armenia:before {
+  content: "🇦🇲";
+}
+.ec-aruba:before {
+  content: "🇦🇼";
+}
+.ec-australia:before {
+  content: "🇦🇺";
+}
+.ec-austria:before {
+  content: "🇦🇹";
+}
+.ec-azerbaijan:before {
+  content: "🇦🇿";
+}
+.ec-bahamas:before {
+  content: "🇧🇸";
+}
+.ec-bahrain:before {
+  content: "🇧🇭";
+}
+.ec-bangladesh:before {
+  content: "🇧🇩";
+}
+.ec-barbados:before {
+  content: "🇧🇧";
+}
+.ec-belarus:before {
+  content: "🇧🇾";
+}
+.ec-belgium:before {
+  content: "🇧🇪";
+}
+.ec-belize:before {
+  content: "🇧🇿";
+}
+.ec-benin:before {
+  content: "🇧🇯";
+}
+.ec-bermuda:before {
+  content: "🇧🇲";
+}
+.ec-bhutan:before {
+  content: "🇧🇹";
+}
+.ec-bolivia:before {
+  content: "🇧🇴";
+}
+.ec-caribbean-netherlands:before {
+  content: "🇧🇶";
+}
+.ec-bosnia-herzegovina:before {
+  content: "🇧🇦";
+}
+.ec-botswana:before {
+  content: "🇧🇼";
+}
+.ec-brazil:before {
+  content: "🇧🇷";
+}
+.ec-british-indian-ocean-territory:before {
+  content: "🇮🇴";
+}
+.ec-british-virgin-islands:before {
+  content: "🇻🇬";
+}
+.ec-brunei:before {
+  content: "🇧🇳";
+}
+.ec-bulgaria:before {
+  content: "🇧🇬";
+}
+.ec-burkina-faso:before {
+  content: "🇧🇫";
+}
+.ec-burundi:before {
+  content: "🇧🇮";
+}
+.ec-cape-verde:before {
+  content: "🇨🇻";
+}
+.ec-cambodia:before {
+  content: "🇰🇭";
+}
+.ec-cameroon:before {
+  content: "🇨🇲";
+}
+.ec-canada:before {
+  content: "🇨🇦";
+}
+.ec-canary-islands:before {
+  content: "🇮🇨";
+}
+.ec-cayman-islands:before {
+  content: "🇰🇾";
+}
+.ec-central-african-republic:before {
+  content: "🇨🇫";
+}
+.ec-chad:before {
+  content: "🇹🇩";
+}
+.ec-chile:before {
+  content: "🇨🇱";
+}
+.ec-cn:before {
+  content: "🇨🇳";
+}
+.ec-christmas-island:before {
+  content: "🇨🇽";
+}
+.ec-cocos-islands:before {
+  content: "🇨🇨";
+}
+.ec-colombia:before {
+  content: "🇨🇴";
+}
+.ec-comoros:before {
+  content: "🇰🇲";
+}
+.ec-congo-brazzaville:before {
+  content: "🇨🇬";
+}
+.ec-congo-kinshasa:before {
+  content: "🇨🇩";
+}
+.ec-cook-islands:before {
+  content: "🇨🇰";
+}
+.ec-costa-rica:before {
+  content: "🇨🇷";
+}
+.ec-croatia:before {
+  content: "🇭🇷";
+}
+.ec-cuba:before {
+  content: "🇨🇺";
+}
+.ec-curacao:before {
+  content: "🇨🇼";
+}
+.ec-cyprus:before {
+  content: "🇨🇾";
+}
+.ec-czech-republic:before {
+  content: "🇨🇿";
+}
+.ec-denmark:before {
+  content: "🇩🇰";
+}
+.ec-djibouti:before {
+  content: "🇩🇯";
+}
+.ec-dominica:before {
+  content: "🇩🇲";
+}
+.ec-dominican-republic:before {
+  content: "🇩🇴";
+}
+.ec-ecuador:before {
+  content: "🇪🇨";
+}
+.ec-egypt:before {
+  content: "🇪🇬";
+}
+.ec-el-salvador:before {
+  content: "🇸🇻";
+}
+.ec-equatorial-guinea:before {
+  content: "🇬🇶";
+}
+.ec-eritrea:before {
+  content: "🇪🇷";
+}
+.ec-estonia:before {
+  content: "🇪🇪";
+}
+.ec-ethiopia:before {
+  content: "🇪🇹";
+}
+.ec-eu:before {
+  content: "🇪🇺";
+}
+.ec-falkland-islands:before {
+  content: "🇫🇰";
+}
+.ec-faroe-islands:before {
+  content: "🇫🇴";
+}
+.ec-fiji:before {
+  content: "🇫🇯";
+}
+.ec-finland:before {
+  content: "🇫🇮";
+}
+.ec-fr:before {
+  content: "🇫🇷";
+}
+.ec-french-guiana:before {
+  content: "🇬🇫";
+}
+.ec-french-polynesia:before {
+  content: "🇵🇫";
+}
+.ec-french-southern-territories:before {
+  content: "🇹🇫";
+}
+.ec-gabon:before {
+  content: "🇬🇦";
+}
+.ec-gambia:before {
+  content: "🇬🇲";
+}
+.ec-georgia:before {
+  content: "🇬🇪";
+}
+.ec-de:before {
+  content: "🇩🇪";
+}
+.ec-ghana:before {
+  content: "🇬🇭";
+}
+.ec-gibraltar:before {
+  content: "🇬🇮";
+}
+.ec-greece:before {
+  content: "🇬🇷";
+}
+.ec-greenland:before {
+  content: "🇬🇱";
+}
+.ec-grenada:before {
+  content: "🇬🇩";
+}
+.ec-guadeloupe:before {
+  content: "🇬🇵";
+}
+.ec-guam:before {
+  content: "🇬🇺";
+}
+.ec-guatemala:before {
+  content: "🇬🇹";
+}
+.ec-guernsey:before {
+  content: "🇬🇬";
+}
+.ec-guinea:before {
+  content: "🇬🇳";
+}
+.ec-guinea-bissau:before {
+  content: "🇬🇼";
+}
+.ec-guyana:before {
+  content: "🇬🇾";
+}
+.ec-haiti:before {
+  content: "🇭🇹";
+}
+.ec-honduras:before {
+  content: "🇭🇳";
+}
+.ec-hong-kong:before {
+  content: "🇭🇰";
+}
+.ec-hungary:before {
+  content: "🇭🇺";
+}
+.ec-iceland:before {
+  content: "🇮🇸";
+}
+.ec-india:before {
+  content: "🇮🇳";
+}
+.ec-indonesia:before {
+  content: "🇮🇩";
+}
+.ec-iran:before {
+  content: "🇮🇷";
+}
+.ec-iraq:before {
+  content: "🇮🇶";
+}
+.ec-ireland:before {
+  content: "🇮🇪";
+}
+.ec-isle-of-man:before {
+  content: "🇮🇲";
+}
+.ec-israel:before {
+  content: "🇮🇱";
+}
+.ec-it:before {
+  content: "🇮🇹";
+}
+.ec-cote-divoire:before {
+  content: "🇨🇮";
+}
+.ec-jamaica:before {
+  content: "🇯🇲";
+}
+.ec-jp:before {
+  content: "🇯🇵";
+}
+.ec-jersey:before {
+  content: "🇯🇪";
+}
+.ec-jordan:before {
+  content: "🇯🇴";
+}
+.ec-kazakhstan:before {
+  content: "🇰🇿";
+}
+.ec-kenya:before {
+  content: "🇰🇪";
+}
+.ec-kiribati:before {
+  content: "🇰🇮";
+}
+.ec-kosovo:before {
+  content: "🇽🇰";
+}
+.ec-kuwait:before {
+  content: "🇰🇼";
+}
+.ec-kyrgyzstan:before {
+  content: "🇰🇬";
+}
+.ec-laos:before {
+  content: "🇱🇦";
+}
+.ec-latvia:before {
+  content: "🇱🇻";
+}
+.ec-lebanon:before {
+  content: "🇱🇧";
+}
+.ec-lesotho:before {
+  content: "🇱🇸";
+}
+.ec-liberia:before {
+  content: "🇱🇷";
+}
+.ec-libya:before {
+  content: "🇱🇾";
+}
+.ec-liechtenstein:before {
+  content: "🇱🇮";
+}
+.ec-lithuania:before {
+  content: "🇱🇹";
+}
+.ec-luxembourg:before {
+  content: "🇱🇺";
+}
+.ec-macau:before {
+  content: "🇲🇴";
+}
+.ec-macedonia:before {
+  content: "🇲🇰";
+}
+.ec-madagascar:before {
+  content: "🇲🇬";
+}
+.ec-malawi:before {
+  content: "🇲🇼";
+}
+.ec-malaysia:before {
+  content: "🇲🇾";
+}
+.ec-maldives:before {
+  content: "🇲🇻";
+}
+.ec-mali:before {
+  content: "🇲🇱";
+}
+.ec-malta:before {
+  content: "🇲🇹";
+}
+.ec-marshall-islands:before {
+  content: "🇲🇭";
+}
+.ec-martinique:before {
+  content: "🇲🇶";
+}
+.ec-mauritania:before {
+  content: "🇲🇷";
+}
+.ec-mauritius:before {
+  content: "🇲🇺";
+}
+.ec-mayotte:before {
+  content: "🇾🇹";
+}
+.ec-mexico:before {
+  content: "🇲🇽";
+}
+.ec-micronesia:before {
+  content: "🇫🇲";
+}
+.ec-moldova:before {
+  content: "🇲🇩";
+}
+.ec-monaco:before {
+  content: "🇲🇨";
+}
+.ec-mongolia:before {
+  content: "🇲🇳";
+}
+.ec-montenegro:before {
+  content: "🇲🇪";
+}
+.ec-montserrat:before {
+  content: "🇲🇸";
+}
+.ec-morocco:before {
+  content: "🇲🇦";
+}
+.ec-mozambique:before {
+  content: "🇲🇿";
+}
+.ec-myanmar:before {
+  content: "🇲🇲";
+}
+.ec-namibia:before {
+  content: "🇳🇦";
+}
+.ec-nauru:before {
+  content: "🇳🇷";
+}
+.ec-nepal:before {
+  content: "🇳🇵";
+}
+.ec-netherlands:before {
+  content: "🇳🇱";
+}
+.ec-new-caledonia:before {
+  content: "🇳🇨";
+}
+.ec-new-zealand:before {
+  content: "🇳🇿";
+}
+.ec-nicaragua:before {
+  content: "🇳🇮";
+}
+.ec-niger:before {
+  content: "🇳🇪";
+}
+.ec-nigeria:before {
+  content: "🇳🇬";
+}
+.ec-niue:before {
+  content: "🇳🇺";
+}
+.ec-norfolk-island:before {
+  content: "🇳🇫";
+}
+.ec-northern-mariana-islands:before {
+  content: "🇲🇵";
+}
+.ec-north-korea:before {
+  content: "🇰🇵";
+}
+.ec-norway:before {
+  content: "🇳🇴";
+}
+.ec-oman:before {
+  content: "🇴🇲";
+}
+.ec-pakistan:before {
+  content: "🇵🇰";
+}
+.ec-palau:before {
+  content: "🇵🇼";
+}
+.ec-palestinian-territories:before {
+  content: "🇵🇸";
+}
+.ec-panama:before {
+  content: "🇵🇦";
+}
+.ec-papua-new-guinea:before {
+  content: "🇵🇬";
+}
+.ec-paraguay:before {
+  content: "🇵🇾";
+}
+.ec-peru:before {
+  content: "🇵🇪";
+}
+.ec-philippines:before {
+  content: "🇵🇭";
+}
+.ec-pitcairn-islands:before {
+  content: "🇵🇳";
+}
+.ec-poland:before {
+  content: "🇵🇱";
+}
+.ec-portugal:before {
+  content: "🇵🇹";
+}
+.ec-puerto-rico:before {
+  content: "🇵🇷";
+}
+.ec-qatar:before {
+  content: "🇶🇦";
+}
+.ec-reunion:before {
+  content: "🇷🇪";
+}
+.ec-romania:before {
+  content: "🇷🇴";
+}
+.ec-ru:before {
+  content: "🇷🇺";
+}
+.ec-rwanda:before {
+  content: "🇷🇼";
+}
+.ec-st-barthelemy:before {
+  content: "🇧🇱";
+}
+.ec-st-helena:before {
+  content: "🇸🇭";
+}
+.ec-st-kitts-nevis:before {
+  content: "🇰🇳";
+}
+.ec-st-lucia:before {
+  content: "🇱🇨";
+}
+.ec-st-pierre-miquelon:before {
+  content: "🇵🇲";
+}
+.ec-st-vincent-grenadines:before {
+  content: "🇻🇨";
+}
+.ec-samoa:before {
+  content: "🇼🇸";
+}
+.ec-san-marino:before {
+  content: "🇸🇲";
+}
+.ec-sao-tome-principe:before {
+  content: "🇸🇹";
+}
+.ec-saudi-arabia:before {
+  content: "🇸🇦";
+}
+.ec-senegal:before {
+  content: "🇸🇳";
+}
+.ec-serbia:before {
+  content: "🇷🇸";
+}
+.ec-seychelles:before {
+  content: "🇸🇨";
+}
+.ec-sierra-leone:before {
+  content: "🇸🇱";
+}
+.ec-singapore:before {
+  content: "🇸🇬";
+}
+.ec-sint-maarten:before {
+  content: "🇸🇽";
+}
+.ec-slovakia:before {
+  content: "🇸🇰";
+}
+.ec-slovenia:before {
+  content: "🇸🇮";
+}
+.ec-solomon-islands:before {
+  content: "🇸🇧";
+}
+.ec-somalia:before {
+  content: "🇸🇴";
+}
+.ec-south-africa:before {
+  content: "🇿🇦";
+}
+.ec-south-georgia-south-sandwich-islands:before {
+  content: "🇬🇸";
+}
+.ec-kr:before {
+  content: "🇰🇷";
+}
+.ec-south-sudan:before {
+  content: "🇸🇸";
+}
+.ec-es:before {
+  content: "🇪🇸";
+}
+.ec-sri-lanka:before {
+  content: "🇱🇰";
+}
+.ec-sudan:before {
+  content: "🇸🇩";
+}
+.ec-suriname:before {
+  content: "🇸🇷";
+}
+.ec-swaziland:before {
+  content: "🇸🇿";
+}
+.ec-sweden:before {
+  content: "🇸🇪";
+}
+.ec-switzerland:before {
+  content: "🇨🇭";
+}
+.ec-syria:before {
+  content: "🇸🇾";
+}
+.ec-taiwan:before {
+  content: "🇹🇼";
+}
+.ec-tajikistan:before {
+  content: "🇹🇯";
+}
+.ec-tanzania:before {
+  content: "🇹🇿";
+}
+.ec-thailand:before {
+  content: "🇹🇭";
+}
+.ec-timor-leste:before {
+  content: "🇹🇱";
+}
+.ec-togo:before {
+  content: "🇹🇬";
+}
+.ec-tokelau:before {
+  content: "🇹🇰";
+}
+.ec-tonga:before {
+  content: "🇹🇴";
+}
+.ec-trinidad-tobago:before {
+  content: "🇹🇹";
+}
+.ec-tunisia:before {
+  content: "🇹🇳";
+}
+.ec-tr:before {
+  content: "🇹🇷";
+}
+.ec-turkmenistan:before {
+  content: "🇹🇲";
+}
+.ec-turks-caicos-islands:before {
+  content: "🇹🇨";
+}
+.ec-tuvalu:before {
+  content: "🇹🇻";
+}
+.ec-uganda:before {
+  content: "🇺🇬";
+}
+.ec-ukraine:before {
+  content: "🇺🇦";
+}
+.ec-united-arab-emirates:before {
+  content: "🇦🇪";
+}
+.ec-uk:before {
+  content: "🇬🇧";
+}
+.ec-england:before {
+  content: "🏴󠁧󠁢󠁥󠁮󠁧󠁿";
+}
+.ec-scotland:before {
+  content: "🏴󠁧󠁢󠁳󠁣󠁴󠁿";
+}
+.ec-wales:before {
+  content: "🏴󠁧󠁢󠁷󠁬󠁳󠁿";
+}
+.ec-us:before {
+  content: "🇺🇸";
+}
+.ec-us-virgin-islands:before {
+  content: "🇻🇮";
+}
+.ec-uruguay:before {
+  content: "🇺🇾";
+}
+.ec-uzbekistan:before {
+  content: "🇺🇿";
+}
+.ec-vanuatu:before {
+  content: "🇻🇺";
+}
+.ec-vatican-city:before {
+  content: "🇻🇦";
+}
+.ec-venezuela:before {
+  content: "🇻🇪";
+}
+.ec-vietnam:before {
+  content: "🇻🇳";
+}
+.ec-wallis-futuna:before {
+  content: "🇼🇫";
+}
+.ec-western-sahara:before {
+  content: "🇪🇭";
+}
+.ec-yemen:before {
+  content: "🇾🇪";
+}
+.ec-zambia:before {
+  content: "🇿🇲";
+}
+.ec-zimbabwe:before {
+  content: "🇿🇼";
+}
+.ec-united-nations:before {
+  content: "🇺🇳";
+}
+.ec-pirate-flag:before {
+  content: "🏴‍☠️";
 }
