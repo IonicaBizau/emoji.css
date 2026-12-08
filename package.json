@@ -1,6 +1,6 @@
 {
   "name": "emoji.css",
-  "version": "1.0.7",
+  "version": "2.0.0",
   "description": "Your website. Emojified. Like FontAwesome for emojis.",
   "main": "lib/index.js",
   "keywords": [
